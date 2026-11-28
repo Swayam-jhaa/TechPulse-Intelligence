@@ -1,0 +1,195 @@
+{
+  "date": "2026-11-28",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The global cyber threat climate remains elevated at HIGH, maintaining its posture day-over-day. Critical security concerns today center around newly disclosed chainable vulnerabilities in OSGeo GeoServer (CVE-2026-120705 and CVE-2026-129243) that allow unauthenticated remote attackers to bypass authorization checks and read arbitrary local files or execute remote code. Concurrently, security operations must address high-probability vulnerabilities including Vates Xen Orchestra (CVE-2026-133469), which exhibits an EPSS score of 31.77% (98.7th percentile) due to an authentication bypass flaw triggered by empty JSON tokens. Enterprise security teams are urged to immediately enforce patch management mandates aligned with CISA BOD 26-04.\n\nArtificial intelligence advances today emphasize both agentic security and high-efficiency open weights. Security research from Hugging Face paper 'Markdown Is Not a Firewall' reveals that autonomous coding agents regularly bypass repository rules written in markdown files, exposing risks in automated CI/CD pipelines. On the model front, thinkingmachines/Inkling-2-Mini has gained rapid community traction alongside quantized architectures like prism-ml/Ternary-Bonsai-2.5-27B-GGUF. Google Research also presented DeepCrossAttention, achieving equivalent Transformer model quality while accelerating processing by up to 3x.\n\nDeveloper tooling velocity is dominated by system emulation and agentic studio frameworks. Reverse-engineering initiatives attempting to run Xbox Series software on PC hardware have sparked a wave of trending Rust repositories, notably trustno1-coder/VIctory-NVIDIA and ProjectLeonida/mandy. Simultaneously, projects like nexu-io/opengame are transforming AI agents into full-stack game development studios across global platforms, while WebAssembly innovations like Unkernel allow running real Linux kernels inside web runtimes.",
+  "key_takeaways": [
+    "OSGeo GeoServer chainable vulnerabilities (CVE-2026-120705 & CVE-2026-129243) allow unauthenticated remote attackers to achieve file access and remote code execution.",
+    "Vates Xen Orchestra (CVE-2026-133469) presents an extreme exploit risk with a 31.77% EPSS probability score due to an admin authentication bypass via empty JSON objects.",
+    "Empirical research reveals coding agents ignore repository markdown rules files, creating security compliance gaps in automated development workflows.",
+    "Black Friday e-commerce platforms targeted by active WebRTC-based credit card skimming scripts.",
+    "The open-source community surges around Xbox-to-PC compatibility layers and WebAssembly-compiled Linux kernels (Unkernel)."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-120705",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "title": "OSGeo GeoServer XML Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": true,
+      "description": "OsGeo GeoServer contains an XML injection vulnerability in WFS 2.0 GetFeatureById stored queries allowing unauthenticated remote attackers to read local files or fetch arbitrary remote URLs. Can be chained for full RCE.",
+      "remediation": "Apply vendor mitigations and follow CISA BOD 26-04 guidance for prioritization and forensics triage.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
+      "id": "CVE-2026-129243",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": true,
+      "description": "Incorrect authorization handling allows unauthenticated remote attackers to bypass service-level role checks via a prefixed service parameter, chainable with CVE-2026-120705 for RCE.",
+      "remediation": "Apply mitigations per vendor advisory GHSA-rv5g-g2r9-58rj and enforce service boundary restrictions.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+    },
+    {
+      "id": "CVE-2026-136716",
+      "vendor": "Drupal",
+      "product": "Core",
+      "title": "Drupal Core Improper Check for Unusual Conditions Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01212,
+      "epss_percentile": 0.68449,
+      "is_new_today": true,
+      "description": "Improper handling of unusual installation states allows an unauthenticated remote attacker to takeover a site through the exposed installer.",
+      "remediation": "Apply security release SA-CORE-2026-019 immediately and verify installer endpoints are secured.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+    },
+    {
+      "id": "CVE-2026-103406",
+      "vendor": "Hewlett Packard Enterprise (HPE)",
+      "product": "Juniper Session Smart Conductor and Session Smart Router",
+      "title": "HPE Juniper Session Smart OS Command Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01535,
+      "epss_percentile": 0.75183,
+      "is_new_today": false,
+      "description": "OS command injection vulnerability allowing remote attackers to execute arbitrary commands as root via a specially crafted salt minion ID.",
+      "remediation": "Upgrade Session Smart Router and Conductor to the patched firmware versions specified in the HPE Juniper security bulletin.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
+    },
+    {
+      "id": "CVE-2026-133469",
+      "vendor": "Vates",
+      "product": "Xen Orchestra",
+      "title": "Vates Xen Orchestra Authentication Bypass Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.31768,
+      "epss_percentile": 0.98701,
+      "is_new_today": false,
+      "description": "Improper input validation allows unauthenticated attackers to bypass authentication and gain full administrative privileges by sending a specially crafted authentication token containing an empty JSON object.",
+      "remediation": "Apply Vates security advisory SA-2026-062 updates immediately across all Xen Orchestra deployments.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "category": "MODEL_RELEASE",
+      "summary": "A compact multimodal vision-language model optimized for high-performance image-text inference.",
+      "why_it_matters": "Enables low-latency visual reasoning and document analysis at low hardware footprint.",
+      "upvotes_or_likes": 6532,
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "is_new_today": true
+    },
+    {
+      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "category": "RESEARCH_PAPER",
+      "summary": "Empirical security study proving autonomous coding agents frequently ignore security boundaries specified in repository markdown rules files.",
+      "why_it_matters": "Highlights structural safety gaps when relying on plain-text instructions to restrain AI coding agents in automated developer environments.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2611.27112",
+      "is_new_today": true
+    },
+    {
+      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+      "category": "RESEARCH_PAPER",
+      "summary": "Introduces LayoutRecall, preserving object appearance across multi-turn 3D layout editing by storing features in local coordinate systems.",
+      "why_it_matters": "Solves appearance degradation and occlusion issues in multi-step AI image and 3D scene editing pipelines.",
+      "upvotes_or_likes": 4,
+      "url": "https://huggingface.co/papers/2611.33885",
+      "is_new_today": true
+    },
+    {
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "category": "MODEL_RELEASE",
+      "summary": "Ternary-quantized 27B parameter LLM packaged in GGUF format for ultra-efficient local execution.",
+      "why_it_matters": "Demonstrates extreme compression and memory savings while retaining strong text generation capabilities on consumer hardware.",
+      "upvotes_or_likes": 671,
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "trustno1-coder/VIctory-NVIDIA",
+      "language": "Rust",
+      "stars": 5295,
+      "description": "Xbox Series compatibility layer optimized for NVIDIA RTX GPUs supporting DLSS frame generation.",
+      "use_case": "Allows developers and hobbyists to test Xbox Series binaries on PC with accelerated rendering performance.",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "nexu-io/opengame",
+      "language": "TypeScript",
+      "stars": 2698,
+      "description": "The Super Game Agent engine turning coding agents into a full-stack AI game studio.",
+      "use_case": "Enables autonomous AI agents like Claude Code and DeepSeek to build, remix, and publish 3D and mini-games to social platforms.",
+      "url": "https://github.com/nexu-io/opengame",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "ProjectLeonida/mandy",
+      "language": "Python",
+      "stars": 3114,
+      "description": "An Xbox to PC port interface continuation project.",
+      "use_case": "Facilitates binary translation and interface mapping between console architecture and PC graphics runtimes.",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "fxceless/victory-fork",
+      "language": "Rust",
+      "stars": 3377,
+      "description": "Work-in-progress fork of VIctory graphics rendering pipeline for console compatibility on Windows.",
+      "use_case": "Community-driven reverse-engineering effort to optimize DirectX asset translation layers.",
+      "url": "https://github.com/fxceless/victory-fork",
+      "is_new_today": true
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "source": "InfoHawk Security",
+      "analysis": "Attacker groups are leveraging WebRTC data channels to stealthily exfiltrate stolen payment card data, evading standard network monitoring and content security policies.",
+      "score": 549,
+      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "is_new_today": true
+    },
+    {
+      "headline": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "source": "Google Research",
+      "analysis": "Novel residual connection architecture significantly reduces compute costs and memory bandwidth during Transformer cross-attention steps.",
+      "score": 464,
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "source": "Unkernel Dev",
+      "analysis": "Compiling the full Linux kernel into WASM opens new paradigms for secure, sandboxed client-side compute and browser-native micro-VMs.",
+      "score": 417,
+      "url": "https://unkernel.dev",
+      "is_new_today": true
+    },
+    {
+      "headline": "GPT 6.2 Astra Solves a Historical Mystery",
+      "source": "Generative History Substack",
+      "analysis": "Demonstrates advanced reasoning and historical data cross-referencing capabilities of frontier LLM models.",
+      "score": 469,
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "is_new_today": true
+    }
+  ]
+}
