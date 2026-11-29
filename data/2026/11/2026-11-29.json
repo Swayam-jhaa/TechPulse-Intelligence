@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-29",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The global cyber threat climate remains elevated at HIGH day-over-day, anchored by severe enterprise infrastructure vulnerabilities requiring rapid remediation. Highlighting today's landscape is CVE-2026-133469 in Vates Xen Orchestra, an authentication bypass carrying a critical FIRST.org EPSS exploit probability of 33.3% (98.7th percentile) caused by improper token validation. Additionally, OSGeo GeoServer faces a multi-vulnerability exploit chain (CVE-2026-120705, CVE-2026-129243, and related flaws) that allows unauthenticated attackers to bypass access controls and achieve remote code execution. Security teams must prioritize emergency patching under CISA BOD 26-04 guidelines across affected virtualization and GIS platforms.\n\nIn artificial intelligence research and open weights, innovation centers on hardware efficiency and modal alignment. Newly released research highlights DAWIN, a continuous-time neural primitive designed for spatiotemporal modeling, and BiSAT, which unifies acoustic detail with semantic representation in speech models. In open weights, Unsloth's GGUF release of Inkling-2-Mini and SulphurAI's Sulphur-3 showcase accelerating community adoption of lightweight multimodal and general reasoning models for local execution.\n\nDeveloper tooling and ecosystem trends reflect significant interest in extreme systems programming and platform shifts. Highlighted projects include llm.asm—surfacing bare-metal Qwen3 inference written in pure x86-64 assembly with zero dependencies—and Rust-based emulation projects like VIctory. Simultaneously, major platform migration announcements, such as PocketBase moving off GitHub and Google slating the end of Gmail's legacy 'Send as' feature for 2027, signal changing operational dynamics for developers.",
+  "key_takeaways": [
+    "NEW: DAWIN introduces a continuous-time wave primitive for neural networks to process irregular spatiotemporal data.",
+    "NEW: Unsloth releases Inkling-2-Mini GGUF, accelerating local lightweight vision-language model deployment.",
+    "NEW: PocketBase officially migrates maintainership infrastructure off GitHub.",
+    "CRITICAL CVES: Vates Xen Orchestra authentication bypass (EPSS 33.3%, 98.7th percentile) allows unauthenticated admin access via malformed JSON tokens.",
+    "RCE EXPLOIT CHAIN: OSGeo GeoServer vulnerable to multi-CVE chain combining XML injection and authorization bypass for unauthenticated RCE."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-133469",
+      "vendor": "Vates",
+      "product": "Xen Orchestra",
+      "title": "Vates Xen Orchestra Authentication Bypass Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": true,
+      "epss_score": 0.33324,
+      "epss_percentile": 0.98761,
+      "is_new_today": false,
+      "description": "Vates Xen Orchestra contains an improper input validation vulnerability where an unauthenticated remote attacker can bypass authentication and gain administrative privileges using a specially crafted token containing an empty JSON object.",
+      "remediation": "Apply vendor security updates immediately according to advisory VATES-SA-2026-062 and adhere to CISA BOD 26-04 guidance.",
+      "source_url": "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/"
+    },
+    {
+      "id": "CVE-2026-129243",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": false,
+      "description": "GeoServer contains an authorization vulnerability permitting unauthenticated attackers to bypass service-level role checks via a prefixed service parameter, chainable with CVE-2026-120705 for unauthenticated RCE.",
+      "remediation": "Upgrade GeoServer installations to the latest patched version following OSGeo security advisories.",
+      "source_url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
+    },
+    {
+      "id": "CVE-2026-120705",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "title": "OSGeo GeoServer XML Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": false,
+      "description": "An XML injection flaw in GeoServer allows unauthenticated remote attackers to read arbitrary local text files or initiate outbound HTTP/HTTPS requests via crafted ID parameters in WFS 2.0 GetFeatureById queries.",
+      "remediation": "Apply OSGeo security patches and restrict untrusted access to WFS endpoints.",
+      "source_url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47"
+    },
+    {
+      "id": "CVE-2026-136716",
+      "vendor": "Drupal",
+      "product": "Core",
+      "title": "Drupal Core Installer Site Takeover Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.05461,
+      "epss_percentile": 0.93526,
+      "is_new_today": false,
+      "description": "Drupal Core fails to properly validate unusual installation states, allowing an unauthenticated remote attacker to take over sites via exposed installer endpoints.",
+      "remediation": "Update Drupal Core to the latest security maintenance release (SA-CORE-2026-019) and block external access to installer scripts.",
+      "source_url": "https://www.drupal.org/sa-core-2026-019"
+    },
+    {
+      "id": "CVE-2026-103406",
+      "vendor": "Hewlett Packard Enterprise (HPE)",
+      "product": "Juniper Session Smart Conductor and Session Smart Router",
+      "title": "HPE Juniper Session Smart OS Command Injection",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01535,
+      "epss_percentile": 0.75193,
+      "is_new_today": false,
+      "description": "An OS command injection vulnerability in HPE Juniper Session Smart products allows remote attackers to execute arbitrary root commands via a crafted salt minion ID.",
+      "remediation": "Install patched Session Smart Router and Conductor software updates provided in Juniper's security bulletin.",
+      "source_url": "https://supportportal.juniper.net/s/article/2026-10-On-Demand-Security-Bulletin-Session-Smart-Router-and-Session-Smart-Conductor-Multiple-internally-discovered-vulnerabilities-resolved"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "DAWIN: Damped Atomic Wave Integration Neurons",
+      "category": "RESEARCH_PAPER",
+      "summary": "DAWIN introduces a continuous-time neural primitive coupling spatial projection with damped wave excitation to process irregular spatiotemporal data continuous in physical time.",
+      "why_it_matters": "Provides Transformers and GNNs with unified continuous-time capabilities for complex physical system modeling without step discretization.",
+      "upvotes_or_likes": 3,
+      "url": "https://huggingface.co/papers/2611.30025",
+      "is_new_today": true
+    },
+    {
+      "title": "BiSAT: Bidirectionally Aligned Tokenization for Speech LMs",
+      "category": "RESEARCH_PAPER",
+      "summary": "BiSAT resolves tokenization trade-offs by bidirectionally aligning semantic and acoustic spaces for audio generation in speech language models.",
+      "why_it_matters": "Allows speech models to achieve high acoustic fidelity while preserving strong semantic cohesion at lower bitrates.",
+      "upvotes_or_likes": 3,
+      "url": "https://huggingface.co/papers/2611.30723",
+      "is_new_today": true
+    },
+    {
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "category": "MODEL_RELEASE",
+      "summary": "Quantized GGUF weights for the Inkling-2-Mini vision-language model, optimized for fast consumer-hardware inference.",
+      "why_it_matters": "Dramatically reduces memory requirements for deploying capable multimodal AI locally.",
+      "upvotes_or_likes": 1712,
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "is_new_today": true
+    },
+    {
+      "title": "SulphurAI/Sulphur-3",
+      "category": "MODEL_RELEASE",
+      "summary": "An open general foundation model demonstrating strong benchmark reasoning capabilities across diverse tasks.",
+      "why_it_matters": "Expands open-weights competition against proprietary general-purpose language models.",
+      "upvotes_or_likes": 1480,
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "alesha-pro/llm.asm",
+      "language": "Assembly",
+      "stars": 3396,
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and Mini-GPT trainer in 100% pure x86-64 NASM assembly without standard dependencies.",
+      "use_case": "Ultra-minimalist, dependency-free bare-metal AI execution and low-level system design.",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "Marvisak/VIctory",
+      "language": "Rust",
+      "stars": 14269,
+      "description": "An experimental Xbox Series compatibility layer written in Rust designed to run modern console titles on PC platform hardware.",
+      "use_case": "System-level translation and console graphics compatibility layer research.",
+      "url": "https://github.com/Marvisak/VIctory",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "trustno1-coder/VIctory-NVIDIA",
+      "language": "Rust",
+      "stars": 8143,
+      "description": "NVIDIA GPU optimized version of VIctory supporting DLSS frame generation and customized rendering panels.",
+      "use_case": "Hardware-accelerated performance optimization for compatibility layers on RTX series GPUs.",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "is_new_today": false
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Gmail \"Send as\" ends January 2027",
+      "source": "Hacker News",
+      "analysis": "Google is deprecating legacy domain aliasing features in standard Gmail, requiring engineering teams relying on basic custom outbound routing to migrate to formal transactional email services.",
+      "score": 489,
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "is_new_today": true
+    },
+    {
+      "headline": "PocketBase has moved off GitHub",
+      "source": "Hacker News",
+      "analysis": "The popular open-source backend tool has migrated core repository infrastructure away from GitHub, highlighting ongoing discussions around developer platform independence.",
+      "score": 358,
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "is_new_today": true
+    },
+    {
+      "headline": "Show HN: I made a tiny live replica of SFO",
+      "source": "Hacker News",
+      "analysis": "An impressive technical showcase demonstrating high-concurrency real-time telemetry rendering for airport traffic simulation.",
+      "score": 495,
+      "url": "https://tinysfo.com/",
+      "is_new_today": true
+    }
+  ]
+}

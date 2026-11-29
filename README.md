@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-11-28 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-11-29 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- OSGeo GeoServer chainable vulnerabilities (CVE-2026-120705 & CVE-2026-129243) allow unauthenticated remote attackers to achieve file access and remote code execution.
-- Vates Xen Orchestra (CVE-2026-133469) presents an extreme exploit risk with a 31.77% EPSS probability score due to an admin authentication bypass via empty JSON objects.
-- Empirical research reveals coding agents ignore repository markdown rules files, creating security compliance gaps in automated development workflows.
+- NEW: DAWIN introduces a continuous-time wave primitive for neural networks to process irregular spatiotemporal data.
+- NEW: Unsloth releases Inkling-2-Mini GGUF, accelerating local lightweight vision-language model deployment.
+- NEW: PocketBase officially migrates maintainership infrastructure off GitHub.
 
-👉 **[Read Full Daily Intelligence Report (2026-11-28)](reports/2026/11/2026-11-28.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-11-29)](reports/2026/11/2026-11-29.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
