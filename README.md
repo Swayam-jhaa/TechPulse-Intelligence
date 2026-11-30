@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-11-29 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-11-30 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- NEW: DAWIN introduces a continuous-time wave primitive for neural networks to process irregular spatiotemporal data.
-- NEW: Unsloth releases Inkling-2-Mini GGUF, accelerating local lightweight vision-language model deployment.
-- NEW: PocketBase officially migrates maintainership infrastructure off GitHub.
+- Prioritize patching Vates Xen Orchestra (CVE-2026-133469) immediately due to its high EPSS score (0.33324) and potential for unauthenticated administrative access.
+- Implement CISA BOD 26-04 compliance for all identified high-severity vulnerabilities in GeoServer and Drupal to mitigate risks of remote code execution and site takeover.
+- Adopt lightweight, recurrent safety classifiers like Iris Cyber Probe (ICP) for real-time monitoring of agentic LLM interactions to reduce latency compared to secondary LLM-based checks.
 
-👉 **[Read Full Daily Intelligence Report (2026-11-29)](reports/2026/11/2026-11-29.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-11-30)](reports/2026/11/2026-11-30.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
