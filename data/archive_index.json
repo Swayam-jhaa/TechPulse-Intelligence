@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-11-30",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.3332,
+    "summary": "The cybersecurity landscape remains at a HIGH threat level, driven by persistent exploitation of critical vulnerabilities in enterprise infrastructure. Organizations must prioritize patching Vates Xen...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 3,
+    "news_count": 3,
+    "json_path": "data/2026/11/2026-11-30.json",
+    "md_path": "reports/2026/11/2026-11-30.md"
+  },
+  {
     "date": "2026-11-29",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
