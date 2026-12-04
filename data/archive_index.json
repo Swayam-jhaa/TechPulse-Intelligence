@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-04",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.7119,
+    "summary": "The global cyber threat climate remains at HIGH today, holding steady day-over-day with severe exploit risks in web services and infrastructure management platforms. Exploit Prediction Scoring System ...",
+    "cves_count": 5,
+    "ai_count": 5,
+    "tools_count": 4,
+    "news_count": 4,
+    "json_path": "data/2026/12/2026-12-04.json",
+    "md_path": "reports/2026/12/2026-12-04.md"
+  },
+  {
     "date": "2026-12-03",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

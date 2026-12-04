@@ -1,16 +1,30 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "threat_level": "HIGH",
   "yesterday_threat_level": "HIGH",
-  "executive_summary": "The cybersecurity landscape remains at a HIGH threat level, driven by active exploitation chains targeting critical infrastructure components. Specifically, the OSGeo GeoServer ecosystem is under significant pressure, with multiple high-severity vulnerabilities (CVE-2026-120705, CVE-2026-129243) being chained to achieve unauthenticated remote code execution. EPSS scores for these vulnerabilities remain alarmingly high, with CVE-2026-129243 reaching a 0.71 probability, necessitating immediate patching and strict adherence to CISA BOD 26-04. Organizations must prioritize the remediation of these GeoServer flaws alongside the Rejetto HFS vulnerability, which also facilitates arbitrary code execution via session-cookie forgery.",
+  "executive_summary": "The global cyber threat climate remains at HIGH today, holding steady day-over-day with severe exploit risks in web services and infrastructure management platforms. Exploit Prediction Scoring System (EPSS) data highlights critical vulnerability exposure, led by OSGeo GeoServer's authorization bypass (CVE-2026-129243) carrying an EPSS rating of 71.2% (99.4th percentile) and chainable to remote code execution. Rejetto HTTP File Server (CVE-2026-61500) presents an EPSS score of 55.3% due to weak PRNG key generation leading to administrative session forgery. Newly surfaced today, CVE-2026-87887 in Acronis Backup for cPanel/Plesk introduces sensitive authorization disclosure risks. Organizations must prioritize immediate patching under CISA BOD 26-04 guidelines and audit all web-facing GIS and file storage components.\n\nIn artificial intelligence, open-weights momentum and agentic computer vision frameworks saw significant releases. Model drops included Amazon-FMR's Ergo text generation model and Baidu's Unlimited-SVG, alongside Qwen4-35B-A3B. Research papers emphasized practical grounded autonomy, with Seoul World Model 2 introducing agentic city simulation across multi-altitude views, and Grounded Policy Learning tackling visual grounding failures in long-horizon computer use agents (CUAs).\n\nDeveloper tooling and ecosystem trends highlight a surge in cross-platform virtualization and desktop interoperability tools. Newly trending projects such as WSM (C++) and Reims-Go (Go) facilitate running macOS applications and GPU-accelerated macOS virtual machines on Windows host environments. Industry news focused heavily on post-quantum infrastructure timelines with Cloudflare announcing full post-quantum implementation target dates for 2027, alongside European open-weight model initiatives like Prelude 9B.",
   "key_takeaways": [
-    "Critical RCE chains identified in OSGeo GeoServer; immediate patching is required to mitigate unauthenticated access.",
-    "NSA has issued a formal advisory mandating an immediate transition to post-quantum cryptography (PQC) to secure long-term data integrity.",
-    "New AI research focuses on memory-efficient agents and streaming personalization, reducing the computational overhead of LLM deployment.",
-    "Emergence of 'forma', a 1.2MB pure-Rust headless 3D engine, signals a shift toward lightweight, agent-native tooling for AI-driven 3D modeling.",
-    "The industry is debating the transparency of 'secret' internal models at major AI labs, reflecting a growing demand for open-weights parity."
+    "NEW TODAY: Acronis Backup plugin (CVE-2026-87887) exposes sensitive authorization data in cPanel and Plesk integration environments.",
+    "CRITICAL CVES: OSGeo GeoServer (CVE-2026-129243) exhibits a 71.2% EPSS probability, allowing unauthenticated attackers to bypass service roles and execute remote code.",
+    "REJETTO RISK: Rejetto HFS (CVE-2026-61500) demonstrates a 55.3% EPSS score with predictable PRNG keys allowing full admin session takeover.",
+    "NEW TODAY: Windows-to-macOS runtime and virtualization engines (WSM, Reims-Go) emerged as leading developer tools today.",
+    "NEW TODAY: Cloudflare announced a commitment to complete post-quantum cryptography migration by 2027."
   ],
   "cves": [
+    {
+      "id": "CVE-2026-87887",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": true,
+      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "remediation": "Apply mitigations in accordance with vendor instructions SEC-12645 and adhere to CISA BOD 26-04 guidance.",
+      "source_url": "https://security-advisory.acronis.com/advisories/SEC-12645"
+    },
     {
       "id": "CVE-2026-125160",
       "vendor": "TYPO3",
@@ -19,25 +33,25 @@
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.00857,
-      "epss_percentile": 0.59551,
+      "epss_percentile": 0.59651,
       "is_new_today": false,
-      "description": "Unauthenticated remote attacker can disclose upload storage paths and determine public file URLs, potentially enabling XSS.",
-      "remediation": "Apply vendor-provided security patches and ensure compliance with CISA BOD 26-04.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+      "description": "TYPO3 CMS generates error messages revealing upload storage paths and public URLs of attacker-uploaded files, enabling potential cross-site scripting attacks.",
+      "remediation": "Update TYPO3 CMS core following vendor security advisory typo3-core-sa-2026-029.",
+      "source_url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029"
     },
     {
       "id": "CVE-2026-61500",
       "vendor": "Rejetto",
       "product": "HTTP File Server (HFS)",
-      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak PRNG",
+      "title": "Rejetto HTTP File Server Weak PRNG Vulnerability",
       "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.06452,
-      "epss_percentile": 0.93883,
+      "is_actively_exploited": true,
+      "epss_score": 0.5532,
+      "epss_percentile": 0.9905,
       "is_new_today": false,
-      "description": "Weak PRNG allows session-cookie forgery and subsequent arbitrary code execution.",
-      "remediation": "Update to HFS v3.2.1 or later immediately.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+      "description": "Rejetto HTTP File Server uses a weak PRNG allowing remote unauthenticated attackers to recover session-cookie signing keys, forge administrator cookies, and execute arbitrary code.",
+      "remediation": "Upgrade Rejetto HFS to version 3.2.1 or later immediately.",
+      "source_url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
     },
     {
       "id": "CVE-2026-120705",
@@ -47,11 +61,11 @@
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.22743,
-      "epss_percentile": 0.97777,
+      "epss_percentile": 0.97783,
       "is_new_today": false,
-      "description": "Allows unauthenticated reading of local files and SSRF via crafted WFS 2.0 requests.",
-      "remediation": "Apply vendor patches and restrict access to the WFS interface.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+      "description": "GeoServer XML injection via WFS 2.0 GetFeatureById stored queries allows reading local process files or initiating outbound HTTP requests.",
+      "remediation": "Update GeoServer according to vendor advisory GHSA-39mw-5chv-jh47.",
+      "source_url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47"
     },
     {
       "id": "CVE-2026-129243",
@@ -59,55 +73,59 @@
       "product": "GeoServer",
       "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
       "severity": "HIGH",
-      "is_actively_exploited": false,
+      "is_actively_exploited": true,
       "epss_score": 0.71195,
-      "epss_percentile": 0.99417,
+      "epss_percentile": 0.99419,
       "is_new_today": false,
-      "description": "Bypasses service-level role checks; can be chained for full RCE.",
-      "remediation": "Apply vendor patches immediately; prioritize as per CISA BOD 26-04.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-    },
-    {
-      "id": "CVE-2026-136716",
-      "vendor": "Drupal",
-      "product": "Core",
-      "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.05559,
-      "epss_percentile": 0.93036,
-      "is_new_today": false,
-      "description": "Allows site takeover via exposed installer in specific installation states.",
-      "remediation": "Apply latest Drupal Core security updates.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+      "description": "GeoServer authorization flaw enables remote unauthenticated attackers to bypass service-level role checks via prefixed service parameters, chainable for remote code execution.",
+      "remediation": "Apply official GeoServer patches detailed in security advisory GHSA-rv5g-g2r9-58rj.",
+      "source_url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Exceeding Structural Pruning for Diffusion Transformers without Training",
-      "category": "RESEARCH_PAPER",
-      "summary": "Introduces XSP, a framework for structural compression of diffusion transformers using low-rank approximation without costly recovery training.",
-      "why_it_matters": "Significantly lowers the barrier for deploying large generative models on edge hardware.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2611.40797",
-      "is_new_today": true
-    },
-    {
-      "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
-      "category": "RESEARCH_PAPER",
-      "summary": "A framework for generating personalized LoRA adapters from streaming user interactions without per-user optimization.",
-      "why_it_matters": "Enables real-time model adaptation to user preferences with minimal compute overhead.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2611.30134",
-      "is_new_today": true
-    },
-    {
-      "title": "thinkingmachines/Inkling-2-Mini",
+      "title": "Amazon-FMR/Ergo",
       "category": "MODEL_RELEASE",
-      "summary": "A highly efficient image-text-to-text model with significant community adoption.",
-      "why_it_matters": "Demonstrates the trend toward high-performance, compact multimodal models.",
+      "summary": "High-capacity open text generation model release from Amazon-FMR.",
+      "why_it_matters": "Expands high-performance open foundation options for text generation workflows.",
+      "upvotes_or_likes": 2064,
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "is_new_today": true
+    },
+    {
+      "title": "baidu/Unlimited-SVG",
+      "category": "MODEL_RELEASE",
+      "summary": "Image-text-to-text multimodal model specialized in scalable vector graphics generation.",
+      "why_it_matters": "Enables generative design workflows by translating visual prompts directly into edit-ready vector assets.",
+      "upvotes_or_likes": 1628,
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "is_new_today": true
+    },
+    {
+      "title": "Qwen/Qwen4-35B-A3B",
+      "category": "MODEL_RELEASE",
+      "summary": "35B parameter multimodal image-text model release in the Qwen open model series.",
+      "why_it_matters": "Offers a strong mid-sized open multimodal option suitable for enterprise deployments.",
+      "upvotes_or_likes": 1398,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "is_new_today": true
+    },
+    {
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "category": "RESEARCH_PAPER",
+      "summary": "Urban simulation model capable of dynamically rendering long-range video across cityscapes with adaptive camera viewpoints.",
+      "why_it_matters": "Improves real-world urban decision-making and emergency response planning through automated visual perspective selection.",
+      "upvotes_or_likes": 15,
+      "url": "https://huggingface.co/papers/2612.05086",
+      "is_new_today": true
+    },
+    {
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "category": "RESEARCH_PAPER",
+      "summary": "Methodology to ground desktop agents in actual screen state rather than relying purely on sequential task priors.",
+      "why_it_matters": "Reduces ungrounded action hallucinations when multi-modal agents navigate complex desktop applications.",
       "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/papers/2612.04357",
       "is_new_today": true
     }
   ],
@@ -115,37 +133,71 @@
     {
       "repo_name": "wrong-nebula/forma",
       "language": "Rust",
-      "stars": 1315,
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents.",
-      "use_case": "Enables AI agents to perform 3D B-rep modeling without the overhead of a full GUI application.",
+      "stars": 5720,
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents with a 3D B-rep modeling engine, CLI, and MCP server.",
+      "use_case": "Provides lightweight programmatic 3D CAD modeling capabilities for AI agents.",
       "url": "https://github.com/wrong-nebula/forma",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "mxhm11cr/WSM",
+      "language": "C++",
+      "stars": 2411,
+      "description": "Run macOS applications on Windows desktop using a background runtime with integrated app windows.",
+      "use_case": "Allows seamless execution of macOS native apps directly on Windows developer machines.",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "Nwflower/Reims-Go",
+      "language": "Go",
+      "stars": 2092,
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows platforms.",
+      "use_case": "Simplifies setting up high-performance macOS virtual machines on Windows hardware for development.",
+      "url": "https://github.com/Nwflower/Reims-Go",
       "is_new_today": true
     },
     {
       "repo_name": "Wangdev0/ebti",
       "language": "TypeScript",
-      "stars": 1159,
-      "description": "Open-source market event engine for unified record keeping.",
-      "use_case": "Provides a verifiable, recomputable audit trail for cross-chain financial events.",
+      "stars": 1160,
+      "description": "Open-source market event engine unifying multi-chain and file data into recomputable record proofs.",
+      "use_case": "Standardizes multi-venue financial transaction streams for verification and audit trails.",
       "url": "https://github.com/Wangdev0/ebti",
-      "is_new_today": true
+      "is_new_today": false
     }
   ],
   "tech_news": [
     {
-      "headline": "NSA advises immediate transition to post-quantum cryptography",
-      "source": "NSA",
-      "analysis": "Signals a critical shift in national security policy, forcing enterprise-wide cryptographic agility.",
-      "score": 0,
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "headline": "Prelude 9B open European model",
+      "source": "OpenEuroLLM Blog",
+      "analysis": "Highlights growing European investment in sovereign open-weight language models to reduce reliance on non-EU AI infrastructure.",
+      "score": 842,
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
       "is_new_today": true
     },
     {
-      "headline": "Anthropic and OpenAI should release their secret internal models",
-      "source": "Dwarkesh Podcast",
-      "analysis": "Highlights the growing tension between proprietary AI development and the push for open-weights transparency.",
-      "score": 0,
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "headline": "Cloudflare will be fully post-quantum in 2027",
+      "source": "Cloudflare Blog",
+      "analysis": "Establishes a firm enterprise timeline for complete transition to quantum-resistant encryption algorithms across edge network connections.",
+      "score": 795,
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "is_new_today": true
+    },
+    {
+      "headline": "How far behind are open-weight models?",
+      "source": "Sebastian Raschka Blog",
+      "analysis": "Analyzes the narrowing capability gap between proprietary frontier models and state-of-the-art open-weight AI architectures.",
+      "score": 587,
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "is_new_today": true
+    },
+    {
+      "headline": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "source": "GitHub News",
+      "analysis": "Demonstrates efficient scale in open multimodal Mixture-of-Experts (MoE) model architectures.",
+      "score": 450,
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "is_new_today": true
     }
   ]
