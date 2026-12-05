@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-04 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-05 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 5
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- NEW TODAY: Acronis Backup plugin (CVE-2026-87887) exposes sensitive authorization data in cPanel and Plesk integration environments.
-- CRITICAL CVES: OSGeo GeoServer (CVE-2026-129243) exhibits a 71.2% EPSS probability, allowing unauthenticated attackers to bypass service roles and execute remote code.
-- REJETTO RISK: Rejetto HFS (CVE-2026-61500) demonstrates a 55.3% EPSS score with predictable PRNG keys allowing full admin session takeover.
+- Critical Azure APIM Vulnerability (CVE-2026-139934): Unauthenticated remote attackers can execute unauthorized administrative actions and extract secrets on APIM Classic instances; immediate credential rotation required.
+- PingIDM Authorization Flaws: Newly surfaced HIGH severity vulnerabilities (CVE-2026-80325 and CVE-2026-80326) allow privilege escalation and arbitrary script execution on identity servers.
+- Accessible Model Training: The newly surfaced Lyra repository enables complete 326M-parameter Transformer pretraining and SFT on a single consumer GPU (RTX 3060 Ti).
 
-👉 **[Read Full Daily Intelligence Report (2026-12-04)](reports/2026/12/2026-12-04.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-05)](reports/2026/12/2026-12-05.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
