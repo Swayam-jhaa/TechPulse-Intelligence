@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-06",
+    "threat_level": "ELEVATED",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.0184,
+    "summary": "The global cybersecurity posture has transitioned from yesterday's HIGH rating down to ELEVATED. Today's telemetry reflects a lack of active zero-day exploitation in the wild, though significant autho...",
+    "cves_count": 5,
+    "ai_count": 5,
+    "tools_count": 5,
+    "news_count": 5,
+    "json_path": "data/2026/12/2026-12-06.json",
+    "md_path": "reports/2026/12/2026-12-06.md"
+  },
+  {
     "date": "2026-12-05",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
