@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-05 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-06 ![Threat](https://img.shields.io/badge/THREAT-ELEVATED-yellow?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: ELEVATED | **Active CVEs**: 5 | **AI Breakthroughs**: 5
 
 ### Highlights
-- Critical Azure APIM Vulnerability (CVE-2026-139934): Unauthenticated remote attackers can execute unauthorized administrative actions and extract secrets on APIM Classic instances; immediate credential rotation required.
-- PingIDM Authorization Flaws: Newly surfaced HIGH severity vulnerabilities (CVE-2026-80325 and CVE-2026-80326) allow privilege escalation and arbitrary script execution on identity servers.
-- Accessible Model Training: The newly surfaced Lyra repository enables complete 326M-parameter Transformer pretraining and SFT on a single consumer GPU (RTX 3060 Ti).
+- [NEW TODAY] OpenAI released `openai/mcpfs`, providing standardized Model Context Protocol tools for agentic filesystem operations.
+- [NEW TODAY] Qwen launched Qwen4-35B-A3B, reaching over 100,000 downloads for its open-weights multimodal architecture.
+- [NEW TODAY] Anthropic and OpenAI published a joint statement on recent AI-assisted advances in cryptography.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-05)](reports/2026/12/2026-12-05.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-06)](reports/2026/12/2026-12-06.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
