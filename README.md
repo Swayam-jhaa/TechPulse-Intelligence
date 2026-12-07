@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-06 ![Threat](https://img.shields.io/badge/THREAT-ELEVATED-yellow?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-07 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: ELEVATED | **Active CVEs**: 5 | **AI Breakthroughs**: 5
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- [NEW TODAY] OpenAI released `openai/mcpfs`, providing standardized Model Context Protocol tools for agentic filesystem operations.
-- [NEW TODAY] Qwen launched Qwen4-35B-A3B, reaching over 100,000 downloads for its open-weights multimodal architecture.
-- [NEW TODAY] Anthropic and OpenAI published a joint statement on recent AI-assisted advances in cryptography.
+- Critical Azure APIM authorization vulnerability (CVE-2026-139934, 87th percentile EPSS) demands urgent credential rotation and administrative surface auditing.
+- Enterprise identity framework PingIDM faces severe script execution and field-level permission bypasses (CVE-2026-80325 and CVE-2026-80326), shifting daily threat levels to HIGH.
+- AI safety research reveals self-evolving LLM agents create ambient authority vulnerabilities that accidentally leak confidential cross-context data without external poisoning.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-06)](reports/2026/12/2026-12-06.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-07)](reports/2026/12/2026-12-07.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
