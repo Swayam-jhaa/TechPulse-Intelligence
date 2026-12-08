@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-08",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.3244,
+    "summary": "The global cyber threat posture remains elevated at HIGH today, unchanged day-over-day, driven by critical exposure points in identity management systems and messaging infrastructure. Ping Identity's ...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-08.json",
+    "md_path": "reports/2026/12/2026-12-08.md"
+  },
+  {
     "date": "2026-12-07",
     "threat_level": "HIGH",
     "yesterday_threat_level": "ELEVATED",
