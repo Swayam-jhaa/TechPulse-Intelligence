@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-08 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-09 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Critical Identity Vulnerability: PingIDM CVE-2026-80325 demonstrates a high EPSS score of 32.4% (98th percentile), allowing arbitrary script execution on enterprise IDM servers.
-- New Microsoft Exchange Threat: Newly disclosed CVE-2026-145693 allows unauthenticated attackers to execute malicious scripts and hijack OWA sessions via crafted emails (New Today).
-- Qwen4-35B-A3B Multimodal Model Release: Alibaba's Qwen4-35B-A3B vision-language model emerged today with high community engagement and immediate GGUF quantization support (New Today).
+- NEW: Unauthenticated root-level command execution vulnerability disclosed in Cisco Secure Email Gateway (CVE-2026-131530) via anti-spam header parsing.
+- NEW: Microsoft .NET Framework vulnerability (CVE-2026-142748) poses immediate risk with a 9.18% EPSS score (95.5th percentile) for unauthenticated code injection.
+- NEW: Google open-sources Anneal, linking Rust systems programming with the Lean 4 interactive theorem prover for formal program verification.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-08)](reports/2026/12/2026-12-08.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-09)](reports/2026/12/2026-12-09.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---

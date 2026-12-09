@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-09",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The global cyber threat climate remains at HIGH, holding steady day-over-day due to a surge in critical code execution vulnerabilities affecting enterprise communication and edge infrastructure. A notable flaw in Microsoft .NET Framework (CVE-2026-142748) carries an elevated EPSS exploit probability score of 9.18% (95.5th percentile), allowing unauthenticated code injection via ASP.NET compilation paths. Concurrently, Cisco Secure Email Gateway (CVE-2026-131530) and F5 BIG-IP APM (CVE-2026-145717) face high-severity code execution risks in core traffic handling engines. Security teams must prioritize mitigation and forensic triage in alignment with CISA BOD 26-04.\n\nAI research and open-weights developments are emphasizing hardware-tailored efficiency and autonomous optimization frameworks. Breakthrough research includes QScientist, an agentic framework designed to discover automated, deployment-specific quantization recipes, and One-VIO, enabling calibration-free visual-inertial odometry for physical robotics. In the open-weights ecosystem, quantized releases like Unsloth's GGUF build of Qwen4-35B-A3B are dramatically expanding local inference accessibility for multimodal vision-language models.\n\nDeveloper tooling velocity and system engineering shifts demonstrate strong interest in low-level runtime translation and formal verification. The open-source repository larpcity/larp surfaced today with over 13,000 stars for its Xbox Series to Windows Direct3D 12 compatibility work. Meanwhile, major industry contributions such as Google's Anneal project—enabling formal verification of Rust programs in Lean 4—highlight an accelerated industry movement toward mathematically proven software safety.",
+  "key_takeaways": [
+    "NEW: Unauthenticated root-level command execution vulnerability disclosed in Cisco Secure Email Gateway (CVE-2026-131530) via anti-spam header parsing.",
+    "NEW: Microsoft .NET Framework vulnerability (CVE-2026-142748) poses immediate risk with a 9.18% EPSS score (95.5th percentile) for unauthenticated code injection.",
+    "NEW: Google open-sources Anneal, linking Rust systems programming with the Lean 4 interactive theorem prover for formal program verification.",
+    "NEW: Unsloth releases GGUF quantization models for Qwen4-35B-A3B, unlocking low-vram local deployment of 35B multimodal architectures.",
+    "F5 issues advisories for BIG-IP APM (CVE-2026-145717) eval injection and AI Guardrails SSRF risks (CVE-2026-144435)."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "title": "Microsoft .NET Framework Code Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.09176,
+      "epss_percentile": 0.95507,
+      "is_new_today": true,
+      "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "remediation": "Apply mitigations in accordance with vendor instructions and comply with CISA BOD 26-04 guidance and Forensics Triage Requirements.",
+      "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+    },
+    {
+      "id": "CVE-2026-131530",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "title": "Cisco Secure Email Gateway Improper Neutralization Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": true,
+      "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives vulnerability in the Anti-Spam engine. An unauthenticated remote attacker can send a crafted email with arbitrary code in SMTP headers leading to root command execution.",
+      "remediation": "Update Cisco AsyncOS Software according to vendor advisory and follow CISA BOD 26-04 implementation guidance.",
+      "source_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+    },
+    {
+      "id": "CVE-2026-145717",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "title": "F5 BIG-IP APM Eval Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": true,
+      "description": "F5 BIG-IP APM contains an improper neutralization of directives vulnerability when provisioned with a VDI profile. An unauthenticated remote attacker can cause Traffic Management Microkernel (TMM) to execute arbitrary code.",
+      "remediation": "Apply official F5 updates or follow vendor workaround instructions.",
+      "source_url": "https://my.f5.com/manage/s/article/K000163963"
+    },
+    {
+      "id": "CVE-2026-144435",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "title": "F5 AI Guardrails Server-Side Request Forgery Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": true,
+      "description": "F5 AI Guardrails and F5 AI Red Team contains an SSRF vulnerability when CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL is enabled, allowing authenticated admins to trigger HTTP requests to local network services.",
+      "remediation": "Disable private URL workflow settings or apply recommended vendor patch.",
+      "source_url": "https://my.f5.com/manage/s/article/K000163962"
+    },
+    {
+      "id": "CVE-2026-145693",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "title": "Microsoft Exchange Server Cross-site Scripting Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.03058,
+      "epss_percentile": 0.88142,
+      "is_new_today": false,
+      "description": "Microsoft Exchange Server Outlook on the web (OWA) contains an XSS vulnerability allowing unauthenticated attackers to execute arbitrary script within a user session via crafted emails.",
+      "remediation": "Apply Microsoft December security update for Exchange Server immediately.",
+      "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "category": "RESEARCH_PAPER",
+      "summary": "Introduces QScientist, an automated agentic framework that discovers customized LLM quantization recipes tailored to specific model-hardware deployment environments.",
+      "why_it_matters": "Eliminates manual expert trial-and-error in LLM quantization, enabling optimal trade-offs between memory footprint and inference speed.",
+      "upvotes_or_likes": 2,
+      "url": "https://huggingface.co/papers/2612.12957",
+      "is_new_today": true
+    },
+    {
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "category": "MODEL_RELEASE",
+      "summary": "GGUF quantized open-weights build of the 35B parameter Qwen4 vision-language multimodal foundation model.",
+      "why_it_matters": "Provides optimized quantizations allowing developer edge hardware and local workstations to execute high-parameter multimodal models.",
+      "upvotes_or_likes": 2905,
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "is_new_today": true
+    },
+    {
+      "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
+      "category": "RESEARCH_PAPER",
+      "summary": "presents One-VIO, a visual-inertial odometry approach that estimates camera intrinsics and extrinsics online without prior manual calibration across any lens geometry.",
+      "why_it_matters": "Substantially improves robust autonomy in robotics and drone systems where hardware calibration is missing or subject to drift.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.12068",
+      "is_new_today": true
+    },
+    {
+      "title": "A Simple World Action Model",
+      "category": "RESEARCH_PAPER",
+      "summary": "Proposes Feature-to-Action Regression (FAR) to demonstrate that pretrained visual representations are sufficient for robotic world action modeling without complex downstream fine-tuning.",
+      "why_it_matters": "Simplifies robotic policy training pipelines by reducing compute overhead for action prediction.",
+      "upvotes_or_likes": 8,
+      "url": "https://huggingface.co/papers/2612.07966",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "larpcity/larp",
+      "language": "HLSL",
+      "stars": 13718,
+      "description": "Xbox Series to Windows D3D12 compatibility layer source code.",
+      "use_case": "Enables translation and runtime compatibility for Direct3D 12 render passes target binaries across platforms.",
+      "url": "https://github.com/larpcity/larp",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "RitOnchain/awesome-claude-trading",
+      "language": "Python",
+      "stars": 3129,
+      "description": "Curated collection of Claude-based algorithmic trading frameworks and scripts.",
+      "use_case": "Accelerates financial LLM application development using Claude API integrations for quantitative trading.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "HKUDS/Game-Anything",
+      "language": "JavaScript",
+      "stars": 4410,
+      "description": "Interactive framework leveraging gameplay environments for general learning tasks.",
+      "use_case": "Facilitates reinforcement learning and interactive agent benchmarking inside game environments.",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "MiniMax-AI/MFlashKV",
+      "language": "C++",
+      "stars": 2611,
+      "description": "High-efficiency C++ memory and KV cache management engine for deep learning inference.",
+      "use_case": "Optimizes memory throughput and token generation latencies in large language model serving setups.",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "Covex-Code/covex-neuron",
+      "language": "Python",
+      "stars": 2366,
+      "description": "Modular Python runtime ecosystem for neural model creation.",
+      "use_case": "Provides developers with lightweight primitives for neural network execution and experiment tracking.",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "is_new_today": true
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Nano Banana 3",
+      "source": "Google Blog",
+      "analysis": "Google releases the Nano Banana 3 iteration targeting ultra-compact, high-speed on-device AI workloads.",
+      "score": 1244,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Anneal – Formal verification for Rust programs in Lean 4",
+      "source": "GitHub",
+      "analysis": "Google opens Anneal, bridging Rust operational semantics with Lean 4 to achieve mathematically verified systems code.",
+      "score": 655,
+      "url": "https://github.com/google/anneal",
+      "is_new_today": true
+    },
+    {
+      "headline": "On Donald Knuth’s lecture 'Claude and The Art of Computer Programming'",
+      "source": "LessWrong",
+      "analysis": "Reflections on Donald Knuth's insights regarding AI code generation versus foundational algorithms.",
+      "score": 1025,
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "is_new_today": true
+    },
+    {
+      "headline": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "source": "University of Michigan",
+      "analysis": "Cryptographic researchers urge policy openness regarding LLM tools in automated security and cipher analysis.",
+      "score": 459,
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "is_new_today": true
+    }
+  ]
+}
