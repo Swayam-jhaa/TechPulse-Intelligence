@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-11",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.1079,
+    "summary": "The global cyber threat environment remains at a HIGH security posture day-over-day, anchored by systemic exposure across enterprise management frameworks, build infrastructure, and web application se...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 5,
+    "news_count": 4,
+    "json_path": "data/2026/12/2026-12-11.json",
+    "md_path": "reports/2026/12/2026-12-11.md"
+  },
+  {
     "date": "2026-12-10",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
