@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-12",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.5547,
+    "summary": "The global threat landscape remains at HIGH today, maintaining yesterday's elevated posture due to severe remote execution and supply chain risks. Enterprise infrastructure faces active threats led by...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 3,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-12.json",
+    "md_path": "reports/2026/12/2026-12-12.md"
+  },
+  {
     "date": "2026-12-11",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
