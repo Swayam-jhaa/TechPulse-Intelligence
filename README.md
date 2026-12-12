@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-11 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-12 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- [NEW TODAY] Microsoft released an urgent out-of-band security advisory for IIS (CVE-2026-105519, EPSS 9.48%), addressing a severe path equivalence vulnerability in ASP.NET Forms authentication endpoints.
-- JetBrains TeamCity build pipeline takeover risks (CVE-2026-136858, EPSS 10.79%) and Fortinet management authentication flaws (CVE-2026-147577) require immediate CISA BOD 26-04 remediation.
-- [NEW TODAY] Open-weights model accessibility expanded significantly with optimized GGUF quantizations of Qwen4-35B-A3B released by Unsloth, AtomicChat, and ISTA-DASLab.
+- NEW: Vite output escaping vulnerability (CVE-2026-140097) creates remote code injection risks in modern frontend build tools.
+- NEW: OmniDiMM foundation model unifies 1D text, 2D visual, and 3D spatial representations (Gaussian splats, voxels, NeRFs).
+- NEW: 'Search smuggling' disclosure reveals emergent confirmation bias in autonomous web-browsing AI agents.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-11)](reports/2026/12/2026-12-11.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-12)](reports/2026/12/2026-12-12.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
