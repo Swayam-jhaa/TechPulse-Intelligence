@@ -5,8 +5,18 @@
     <link>https://github.com/swayam-jha/TechPulse-Intelligence</link>
     <description>Automated daily cybersecurity telemetry, FIRST.org EPSS exploit scoring, AI breakthroughs, and trending developer tooling.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:36:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:02:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/swayam-jha/TechPulse-Intelligence/main/data/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TechPulse Daily Briefing - 2026-12-13 [Threat: HIGH]</title>
+      <link>https://github.com/swayam-jha/TechPulse-Intelligence/blob/main/reports/2026/12/2026-12-13.md</link>
+      <guid isPermaLink="false">techpulse-briefing-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>Threat Posture:</strong> HIGH | Peak EPSS: 55.5%</p><p><strong>Telemetry:</strong> 5 Active CVEs | 4 AI Innovations | 5 Trending Tools</p><p>The global threat climate remains HIGH today, heavily driven by critical remote exploitation risks across enterprise infrastructure and core web application frameworks. Most notably, Microsoft Windows...</p><p><a href="https://github.com/swayam-jha/TechPulse-Intelligence/blob/main/reports/2026/12/2026-12-13.md">Read Full Intelligence Briefing on GitHub</a></p>]]></description>
+      <category>Cybersecurity</category>
+      <category>Artificial Intelligence</category>
+      <category>Developer Tools</category>
+    </item>
     <item>
       <title>TechPulse Daily Briefing - 2026-12-12 [Threat: HIGH]</title>
       <link>https://github.com/swayam-jha/TechPulse-Intelligence/blob/main/reports/2026/12/2026-12-12.md</link>
@@ -193,16 +203,6 @@
       <guid isPermaLink="false">techpulse-briefing-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
       <description><![CDATA[<p><strong>Threat Posture:</strong> HIGH | Peak EPSS: 5.5%</p><p><strong>Telemetry:</strong> 5 Active CVEs | 4 AI Innovations | 4 Trending Tools</p><p>The global cybersecurity threat posture remains HIGH today, holding steady day-over-day due to persistent vulnerability exposures across core enterprise software and infrastructure services. High-prio...</p><p><a href="https://github.com/swayam-jha/TechPulse-Intelligence/blob/main/reports/2026/11/2026-11-23.md">Read Full Intelligence Briefing on GitHub</a></p>]]></description>
-      <category>Cybersecurity</category>
-      <category>Artificial Intelligence</category>
-      <category>Developer Tools</category>
-    </item>
-    <item>
-      <title>TechPulse Daily Briefing - 2026-11-22 [Threat: HIGH]</title>
-      <link>https://github.com/swayam-jha/TechPulse-Intelligence/blob/main/reports/2026/11/2026-11-22.md</link>
-      <guid isPermaLink="false">techpulse-briefing-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Threat Posture:</strong> HIGH | Peak EPSS: 5.5%</p><p><strong>Telemetry:</strong> 5 Active CVEs | 5 AI Innovations | 4 Trending Tools</p><p>The global cybersecurity posture remains at a HIGH threat level day-over-day, anchored by systemic enterprise vulnerabilities across network infrastructure, virtualization platforms, and enterprise we...</p><p><a href="https://github.com/swayam-jha/TechPulse-Intelligence/blob/main/reports/2026/11/2026-11-22.md">Read Full Intelligence Briefing on GitHub</a></p>]]></description>
       <category>Cybersecurity</category>
       <category>Artificial Intelligence</category>
       <category>Developer Tools</category>

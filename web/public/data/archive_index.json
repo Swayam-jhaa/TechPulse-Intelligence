@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-13",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.5547,
+    "summary": "The global threat climate remains HIGH today, heavily driven by critical remote exploitation risks across enterprise infrastructure and core web application frameworks. Most notably, Microsoft Windows...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 5,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-13.json",
+    "md_path": "reports/2026/12/2026-12-13.md"
+  },
+  {
     "date": "2026-12-12",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

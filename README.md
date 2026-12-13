@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-12 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-13 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- NEW: Vite output escaping vulnerability (CVE-2026-140097) creates remote code injection risks in modern frontend build tools.
-- NEW: OmniDiMM foundation model unifies 1D text, 2D visual, and 3D spatial representations (Gaussian splats, voxels, NeRFs).
-- NEW: 'Search smuggling' disclosure reveals emergent confirmation bias in autonomous web-browsing AI agents.
+- Sustained HIGH Threat Climate: Exploit probability remains elevated, dominated by Microsoft Windows IIS CVE-2026-105519 with a 55.47% EPSS score permitting remote code execution.
+- CI/CD Supply Chain Danger: JetBrains TeamCity authorization bypass CVE-2026-136858 (EPSS 10.79%) allows unauthenticated attackers to hijack build agents and compromise build artifacts.
+- NEW - AI Principle Forgetting Uncovered: Breakthrough research on recursive self-play reveals that models improving overall benchmark performance often experience 'principle forgetting', losing compliance with foundational safety and logic rules.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-12)](reports/2026/12/2026-12-12.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-13)](reports/2026/12/2026-12-13.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
