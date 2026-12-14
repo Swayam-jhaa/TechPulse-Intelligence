@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-14",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The global cyber threat climate remains HIGH day-over-day, anchored by critical remote code execution and authorization bypass vectors in core enterprise infrastructure and developer build pipelines. Crucially, Microsoft Windows IIS (CVE-2026-105519) demonstrates a critical EPSS exploit probability of 55.47% (99th percentile) via path equivalence flaws in ASP.NET Forms authentication endpoints. Simultaneously, supply-chain and infrastructure threats are heightened by JetBrains TeamCity build-agent takeover flaws (CVE-2026-136858, 10.79% EPSS), Fortinet FortiManager unauthenticated administrative command execution (CVE-2026-147577), and Vite frontend code injection vectors (CVE-2026-140097). Security teams must prioritize out-of-band updates in alignment with CISA BOD 26-04.\n\nIn artificial intelligence, open-weights momentum accelerates with major releases from DeepSeek and Qwen. DeepSeek deployed DeepSeek-V4.1-Flash-1214 alongside Qwen's release of the Qwen4-35B-A3B multimodal model family, driving high community adoption across quantized deployments. Frontiers in foundation research are also expanding with Config2Weights—a framework synthesizing LLM initializations directly from architecture specifications—and Mosaic4D, which advances ray-anchored dynamic 4D mesh generation from raw video streams.\n\nDeveloper ecosystem dynamics are heavily marked by infrastructure reliability challenges and novel cross-platform simulation tooling. HashiCorp HCP Terraform experienced an extended multi-day outage following the weekend, stressing enterprise infrastructure-as-code automation workflows. Concurrently, developer tooling velocity centers on open-source Apple ecosystem virtualization and local AI optimization, led by projects like simbox for Linux-native Apple device simulation and automated local model optimization frameworks.",
+  "key_takeaways": [
+    "CRITICAL INFRASTRUCTURE: Microsoft Windows IIS vulnerability CVE-2026-105519 carries a 55.47% EPSS score, exposing ASP.NET endpoints to network-based unauthenticated code execution.",
+    "SUPPLY CHAIN SECURITY: JetBrains TeamCity authorization bypass (CVE-2026-136858) allows build-agent impersonation, exposing build secrets and pipeline artifacts to remote tampering.",
+    "MODEL RELEASES (NEW): DeepSeek released DeepSeek-V4.1-Flash-1214 while Alibaba's Qwen4-35B-A3B open-weights vision-language model surged in community usage.",
+    "CLOUD OUTAGE (NEW): HashiCorp HCP Terraform faced prolonged operational disruptions following the weekend, impacting enterprise deployment pipelines.",
+    "LOCAL AI DEPLOYMENT: Community tools like all-uncensored-ai and simbox highlight growing developer focus on offline LLM execution and cross-platform native hardware simulation."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-105519",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.55467,
+      "epss_percentile": 0.99101,
+      "is_new_today": false,
+      "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network when ASP.NET Forms authentication is enabled.",
+      "remediation": "Apply emergency Microsoft out-of-band updates immediately and enforce CISA BOD 26-04 prioritization guidelines. Ensure protected ASP.NET endpoints are vetted for access restriction bypasses.",
+      "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+    },
+    {
+      "id": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.10789,
+      "epss_percentile": 0.96086,
+      "is_new_today": false,
+      "description": "JetBrains TeamCity On-Premises contains an authorization bypass during build-agent registration allowing unauthenticated remote attackers to impersonate build agents and compromise secrets or build artifacts.",
+      "remediation": "Upgrade TeamCity On-Premises instances to the latest vendor release and audit build-agent authorization logs for rogue agent registrations.",
+      "source_url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858"
+    },
+    {
+      "id": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.04002,
+      "epss_percentile": 0.91068,
+      "is_new_today": false,
+      "description": "Improper authentication vulnerability in Fortinet FortiAnalyzer and FortiManager allows unauthenticated remote attackers to execute administrative commands via crafted HTTP/HTTPS requests.",
+      "remediation": "Restrict administrative interface access to trusted networks and apply vendor patches per PSIRT advisory FG-IR-26-290.",
+      "source_url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+    },
+    {
+      "id": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.04264,
+      "epss_percentile": 0.91569,
+      "is_new_today": false,
+      "description": "Vite contains an output encoding flaw in module identifier processing that allows unauthenticated attackers to achieve code injection and potential arbitrary code execution.",
+      "remediation": "Update Vite package dependencies to patched versions in all package.json manifests across web projects.",
+      "source_url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+    },
+    {
+      "id": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01611,
+      "epss_percentile": 0.772,
+      "is_new_today": false,
+      "description": "Improper signature verification in SAML authentication allows unauthenticated attackers to cause a denial of service or trigger unauthorized requests to internal firewall endpoints.",
+      "remediation": "Update PAN-OS to patched maintenance releases and verify SAML signature enforcement configurations.",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "category": "MODEL_RELEASE",
+      "summary": "Latest efficient open-weights vision-language model release optimized for rapid inference and multimodal processing.",
+      "why_it_matters": "Provides high-throughput multimodal capability suitable for real-time edge and serverless AI applications.",
+      "upvotes_or_likes": 1748,
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "is_new_today": true
+    },
+    {
+      "title": "Qwen/Qwen4-35B-A3B",
+      "category": "MODEL_RELEASE",
+      "summary": "A 35-billion parameter multimodal model providing state-of-the-art visual-textual reasoning.",
+      "why_it_matters": "Offers enterprise-grade multimodal capabilities with widespread community quantization support.",
+      "upvotes_or_likes": 9551,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "is_new_today": true
+    },
+    {
+      "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
+      "category": "RESEARCH_PAPER",
+      "summary": "Introduces a generative framework that predicts model parameter initializations directly from architecture specifications.",
+      "why_it_matters": "Drastically lowers pre-training compute requirements by replacing random initializations with learned parameter weights.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.18451",
+      "is_new_today": true
+    },
+    {
+      "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+      "category": "RESEARCH_PAPER",
+      "summary": "Generates dynamic 4D meshes from video by anchoring camera-ray bounding boxes per frame rather than a global canonical box.",
+      "why_it_matters": "Prevents spatial distortion during large motion translations in dynamic 3D/4D spatial computing models.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2612.18685",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "tiann/iDroid",
+      "language": "C++",
+      "stars": 12883,
+      "description": "Open an app. You're in iOS.",
+      "use_case": "Enables native iOS execution environments and research on non-Apple hardware.",
+      "url": "https://github.com/tiann/iDroid",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "51bodila/all-uncensored-ai",
+      "language": "Python",
+      "stars": 6621,
+      "description": "Your own uncensored AI on your computer or phone. Auto-detects hardware and sets up private local models.",
+      "use_case": "Automates hardware assessment, model selection, and Ollama configuration for local AI deployment.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "anshpay/simbox",
+      "language": "Python",
+      "stars": 3332,
+      "description": "Run Apple OS ecosystems near native speed on Linux without macOS host requirements.",
+      "use_case": "Allows cross-platform CI/CD and rapid SwiftUI/XCTest execution on Linux infrastructure.",
+      "url": "https://github.com/anshpay/simbox",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "51bodila/quant-trading-math",
+      "language": "Python",
+      "stars": 3885,
+      "description": "Mathematical formulas and Python implementations for algorithmic trading strategies.",
+      "use_case": "Provides verified mathematical functions and backtesting logic for quantitative trading systems.",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "is_new_today": false
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "DeepSeek-v4.1-Flash-1214",
+      "source": "DeepSeek Official Documentation",
+      "analysis": "Signals DeepSeek's rapid iterative model releases targeting low-latency production AI deployments.",
+      "score": 1571,
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "is_new_today": true
+    },
+    {
+      "headline": "HashiCorp HCP Terraform is still down after the weekend",
+      "source": "HashiCorp Status",
+      "analysis": "Highlights risks of centralized SaaS dependencies for infrastructure provision and DevOps operations.",
+      "score": 444,
+      "url": "https://status.hashicorp.com",
+      "is_new_today": true
+    },
+    {
+      "headline": "Skydive",
+      "source": "OpenAI Press",
+      "analysis": "Points to new experimental research initiatives emerging from OpenAI.",
+      "score": 482,
+      "url": "https://openai.com/index/meet-skydive/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Gemini Agent",
+      "source": "Google News",
+      "analysis": "Reflects Google's focus on autonomous AI agent frameworks integrated across their cloud ecosystem.",
+      "score": 228,
+      "url": "https://gemini.google/overview/agent/",
+      "is_new_today": true
+    }
+  ]
+}

@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-14",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.5547,
+    "summary": "The global cyber threat climate remains HIGH day-over-day, anchored by critical remote code execution and authorization bypass vectors in core enterprise infrastructure and developer build pipelines. ...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 4,
+    "json_path": "data/2026/12/2026-12-14.json",
+    "md_path": "reports/2026/12/2026-12-14.md"
+  },
+  {
     "date": "2026-12-13",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

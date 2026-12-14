@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-13 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-14 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Sustained HIGH Threat Climate: Exploit probability remains elevated, dominated by Microsoft Windows IIS CVE-2026-105519 with a 55.47% EPSS score permitting remote code execution.
-- CI/CD Supply Chain Danger: JetBrains TeamCity authorization bypass CVE-2026-136858 (EPSS 10.79%) allows unauthenticated attackers to hijack build agents and compromise build artifacts.
-- NEW - AI Principle Forgetting Uncovered: Breakthrough research on recursive self-play reveals that models improving overall benchmark performance often experience 'principle forgetting', losing compliance with foundational safety and logic rules.
+- CRITICAL INFRASTRUCTURE: Microsoft Windows IIS vulnerability CVE-2026-105519 carries a 55.47% EPSS score, exposing ASP.NET endpoints to network-based unauthenticated code execution.
+- SUPPLY CHAIN SECURITY: JetBrains TeamCity authorization bypass (CVE-2026-136858) allows build-agent impersonation, exposing build secrets and pipeline artifacts to remote tampering.
+- MODEL RELEASES (NEW): DeepSeek released DeepSeek-V4.1-Flash-1214 while Alibaba's Qwen4-35B-A3B open-weights vision-language model surged in community usage.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-13)](reports/2026/12/2026-12-13.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-14)](reports/2026/12/2026-12-14.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
