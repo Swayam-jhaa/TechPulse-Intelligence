@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-14 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-16 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- CRITICAL INFRASTRUCTURE: Microsoft Windows IIS vulnerability CVE-2026-105519 carries a 55.47% EPSS score, exposing ASP.NET endpoints to network-based unauthenticated code execution.
-- SUPPLY CHAIN SECURITY: JetBrains TeamCity authorization bypass (CVE-2026-136858) allows build-agent impersonation, exposing build secrets and pipeline artifacts to remote tampering.
-- MODEL RELEASES (NEW): DeepSeek released DeepSeek-V4.1-Flash-1214 while Alibaba's Qwen4-35B-A3B open-weights vision-language model surged in community usage.
+- Broadcom discloses high-severity VMware vCenter authentication bypass (CVE-2026-123903, EPSS 20.7%) allowing remote admin creation via vmdir (New Today).
+- JetBrains TeamCity authorization bypass (CVE-2026-136858) escalates to a 68.5% EPSS score, posing immediate build pipeline takeover risks.
+- Unpatched iOS zero-day exploit publicly released following vendor disclosure timeline expiration (New Today).
 
-👉 **[Read Full Daily Intelligence Report (2026-12-14)](reports/2026/12/2026-12-14.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-16)](reports/2026/12/2026-12-16.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
