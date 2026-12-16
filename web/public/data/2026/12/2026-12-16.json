@@ -2,13 +2,13 @@
   "date": "2026-12-16",
   "threat_level": "HIGH",
   "yesterday_threat_level": "HIGH",
-  "executive_summary": "The global cyber threat climate remains elevated at HIGH today, matching yesterday's baseline posture due to serious authentication and remote code execution vulnerabilities across core enterprise infrastructure. Highlighting today's threat telemetry is JetBrains TeamCity CVE-2026-136858, an authorization bypass carrying a critical 68.5% EPSS exploit probability score that enables build agent takeover and pipeline supply chain compromises. Concurrently, newly identified high-severity flaws in Broadcom VMware vCenter Server (CVE-2026-123903, EPSS 20.7%) and ONLYOFFICE Workspace (CVE-2026-142119), along with unauthenticated administrative command execution risks in Fortinet FortiManager/FortiAnalyzer (CVE-2026-147577), demand urgent remediation under CISA BOD 26-04 forensic triage directives.\n\nIn artificial intelligence research and model deployment, focus has pivoted toward efficient distillation techniques and reasoning optimization. The release of MinCPSD demonstrates a novel method for distilling black-box reasoning models into open student models via minimal contrastive on-policy self-distillation without degrading chain-of-thought capabilities. In open-weights tooling, quantized models like Qwen4-35B-A3B Uncensored and localized generative audio architectures like ACE Music V1 Flash reflect a continuing trend toward high-performance, edge-runnable model deployment.\n\nDeveloper tooling and systems software are undergoing notable shifts toward multimodal autonomy and memory safety. The rapid adoption of Freefall, an open-source voice and screen agent framework for macOS, underlines developer demand for local AI desktop automation. Simultaneously, the introduction of Blood—a systems programming language with zero unsafe operations, typed effects, and value semantics—signals a strong industry momentum toward modernizing memory safety paradigms. Finally, the public zero-day release impacting iOS following an unaddressed vendor advisory highlights heightened operational risks across mobile endpoints.",
+  "executive_summary": "The global cybersecurity posture remains at a HIGH threat level, maintaining continuity with yesterday's elevated threat posture. Quantitative exploit metrics highlight extreme operational exposure across core infrastructure, dominated by an improper authentication vulnerability in Broadcom VMware vCenter Server (CVE-2026-123903) carrying a critical EPSS probability score of 85.24% (99.72nd percentile). This risk is compounded by high-probability exploit vectors targeting build-agent authentication in JetBrains TeamCity (CVE-2026-136858, EPSS 68.5%) and code injection in Vite (CVE-2026-140097, EPSS 56.38%). Coupled with a publicly disclosed unpatched iOS zero-day repository and a new RCE vector in ONLYOFFICE Workspace (CVE-2026-142119), security teams must prioritize immediate patching and forensic triage under CISA BOD 26-04 guidance. AI research and open-weights models are expanding rapidly across spatial reasoning, real-time audio interaction, and hardware latency estimation. Breakthrough research includes WildTrack3D for metric 3D temporal object tracking and Fish Audio's streaming Automatic Turn Detection for voice agents. Open-weights community benchmarks show significant momentum, with uncensored multimodal offerings like AtomicChat's Qwen4-35B-A3B GGUF variant amassing widespread deployment, while novel latency prediction frameworks enable accurate LLM hardware sizing prior to physical benchmarking. Developer tooling velocity underscores a shift toward local-first AI automation and strict memory safety. The rapid adoption of freefall (over 15,000 stars) demonstrates high demand for open-source desktop voice-and-screen agents. Concurrently, the milestone release of OpenPilot 1.0 signals maturity in open-source autonomous systems, and the introduction of the Blood programming language highlights ongoing architectural efforts to achieve memory-safe systems programming with zero unsafe escape hatches.",
   "key_takeaways": [
-    "Broadcom discloses high-severity VMware vCenter authentication bypass (CVE-2026-123903, EPSS 20.7%) allowing remote admin creation via vmdir (New Today).",
-    "JetBrains TeamCity authorization bypass (CVE-2026-136858) escalates to a 68.5% EPSS score, posing immediate build pipeline takeover risks.",
-    "Unpatched iOS zero-day exploit publicly released following vendor disclosure timeline expiration (New Today).",
-    "MinCPSD introduces on-policy self-distillation to port black-box LLM reasoning into open student architectures (New Today).",
-    "Blood systems programming language launches with zero unsafe code guarantees and typed effects (New Today)."
+    "Broadcom VMware vCenter Server (CVE-2026-123903) presents a severe 85.24% EPSS exploit probability due to vmdir authentication bypass vulnerabilities.",
+    "Public release of an unpatched iOS zero-day exploit repository introduces immediate mobile attack exposure.",
+    "ONLYOFFICE Workspace vulnerability (CVE-2026-142119) enables remote command execution on Linux deployments running Mono.",
+    "Open-source desktop agent tool freefall surfaces as a trending alternative for multimodal OS interaction with 15k+ stars.",
+    "OpenPilot reaches milestone version 1.0 for production open-source automated vehicle control."
   ],
   "cves": [
     {
@@ -18,26 +18,12 @@
       "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.20709,
-      "epss_percentile": 0.97637,
+      "epss_score": 0.8524,
+      "epss_percentile": 0.9972,
       "is_new_today": true,
-      "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
-      "remediation": "Apply mitigations in accordance with vendor security advisories and enforce CISA BOD 26-04 prioritized security updates and forensics triage procedures.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
-    },
-    {
-      "id": "CVE-2026-142119",
-      "vendor": "ONLYOFFICE",
-      "product": "Workspace",
-      "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.05861,
-      "epss_percentile": 0.93503,
-      "is_new_today": true,
-      "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
-      "remediation": "Update ONLYOFFICE Workspace to version 12.9 or higher as specified in vendor documentation.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+      "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir), allowing an unauthenticated remote attacker to bypass authentication and perform unauthorized directory operations.",
+      "remediation": "Apply mitigations per Broadcom advisory 39626 and enforce CISA BOD 26-04 prioritization and forensics triage requirements.",
+      "source_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
     },
     {
       "id": "CVE-2026-136858",
@@ -47,11 +33,39 @@
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.685,
-      "epss_percentile": 0.99357,
+      "epss_percentile": 0.99359,
       "is_new_today": false,
-      "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
-      "remediation": "Apply vendor updates for TeamCity On-Premises immediately to prevent agent impersonation and supply chain compromise.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+      "description": "JetBrains TeamCity On-Premises contains an authorization bypass vulnerability in build-agent registration allowing remote attackers to impersonate build agents and intercept artifacts or secrets.",
+      "remediation": "Upgrade TeamCity On-Premises to the latest patched version following JetBrains security guidance.",
+      "source_url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858"
+    },
+    {
+      "id": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.56382,
+      "epss_percentile": 0.99093,
+      "is_new_today": false,
+      "description": "Vite contains an output encoding vulnerability allowing unauthenticated remote code execution via crafted module identifiers.",
+      "remediation": "Update Vite dependency versions to patched releases per advisory GHSA-p4f5-76q4-ffq7.",
+      "source_url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+    },
+    {
+      "id": "CVE-2026-142119",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.26456,
+      "epss_percentile": 0.9809,
+      "is_new_today": true,
+      "description": "ONLYOFFICE Workspace on Linux deployments running Mono fails to validate ViewState data integrity, allowing unauthenticated remote command execution under the service account.",
+      "remediation": "Apply vendor patches for ONLYOFFICE Workspace 12.9 and conduct forensic triage per CISA directives.",
+      "source_url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9"
     },
     {
       "id": "CVE-2026-147577",
@@ -61,61 +75,47 @@
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.04002,
-      "epss_percentile": 0.90992,
+      "epss_percentile": 0.91012,
       "is_new_today": false,
-      "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "remediation": "Update FortiAnalyzer and FortiManager to patched versions specified in Fortinet advisory FG-IR-26-290.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
-    },
-    {
-      "id": "CVE-2026-140097",
-      "vendor": "Vite",
-      "product": "Vite",
-      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.04779,
-      "epss_percentile": 0.9229,
-      "is_new_today": false,
-      "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-      "remediation": "Upgrade Vite dependency packages to the latest patched version across front-end project trees.",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+      "description": "Fortinet FortiAnalyzer and FortiManager contain an authentication vulnerability allowing unauthenticated remote administrative command execution via HTTP/HTTPS requests.",
+      "remediation": "Apply firmware updates specified in Fortinet advisory FG-IR-26-290.",
+      "source_url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
       "category": "RESEARCH_PAPER",
-      "summary": "Proposes MinCPSD to transform black-box reasoning models into teachers for student models by using on-policy self-distillation without altering student reasoning trajectories.",
-      "why_it_matters": "Enables open-source research teams to effectively distill reasoning capabilities out of proprietary API-only models.",
-      "upvotes_or_likes": 1,
-      "url": "https://huggingface.co/papers/2612.17933",
-      "is_new_today": true
-    },
-    {
-      "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
-      "category": "RESEARCH_PAPER",
-      "summary": "Introduces Coarse-to-Sparse (C2S) Diffusion to overcome quadratic self-attention scaling in diffusion transformers during high-resolution and video generation.",
-      "why_it_matters": "Significantly decreases compute cost and latency when scaling diffusion transformers to high-definition media rendering.",
+      "summary": "Promptable 3D object tracking framework maintaining geometric temporal persistence across video frames rather than relying on independent 2D frame detections.",
+      "why_it_matters": "Significantly improves long-term 3D spatial awareness for robotics and real-world vision models.",
       "upvotes_or_likes": 2,
-      "url": "https://huggingface.co/papers/2612.10446",
+      "url": "https://huggingface.co/papers/2612.12963",
       "is_new_today": true
     },
     {
-      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "title": "Fish Audio Automatic Turn Detection Technical Report",
       "category": "RESEARCH_PAPER",
-      "summary": "Presents the Operator Language Model (OLM) capable of solving 30 families of partial differential equations directly from text descriptions and sparse data.",
-      "why_it_matters": "Bypasses hand-crafted numerical solver code generation for complex physical simulation modeling.",
+      "summary": "Open-weight streaming turn detector built for modular voice agents, using semantic and prosodic cues to manage conversational floor-yielding and speculative reply drafting.",
+      "why_it_matters": "Reduces turn-taking latency and enables natural fluid dialogue in voice AI systems.",
       "upvotes_or_likes": 3,
-      "url": "https://huggingface.co/papers/2612.22806",
+      "url": "https://huggingface.co/papers/2612.21921",
+      "is_new_today": true
+    },
+    {
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "category": "RESEARCH_PAPER",
+      "summary": "Methodology using roofline bounds and learned corrections to accurately predict time-per-output-token (TPOT) for unmeasured GPU hardware and model configurations.",
+      "why_it_matters": "Allows infrastructure engineers to evaluate hardware performance and deployment costs without upfront physical test benches.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.25078",
       "is_new_today": true
     },
     {
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "category": "MODEL_RELEASE",
-      "summary": "A quantized GGUF release of the Qwen4-35B-A3B architecture tuned for unrestricted local conversational inference.",
-      "why_it_matters": "Provides high performance for edge deployment and privacy-focused local hardware setups.",
-      "upvotes_or_likes": 3827,
+      "summary": "Uncensored GGUF quantized conversion of Qwen4 35B vision-language model optimized for high-performance local inference.",
+      "why_it_matters": "Expands accessible, high-capability multimodal open-weights options for offline application integration.",
+      "upvotes_or_likes": 3949,
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "is_new_today": true
     }
@@ -124,63 +124,80 @@
     {
       "repo_name": "walidboulanouar/freefall",
       "language": "Python",
-      "stars": 6537,
-      "description": "The open-source alternative to OpenAI Skydive providing a voice and screen agent for macOS across any model.",
-      "use_case": "Enables local multimodal OS navigation and voice control for enterprise desktop workflows.",
+      "stars": 15177,
+      "description": "Open-source voice and screen agent for macOS providing an alternative to OpenAI Skydive.",
+      "use_case": "Enables autonomous desktop navigation and task automation through local or remote multimodal LLMs.",
       "url": "https://github.com/walidboulanouar/freefall",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "51bodila/all-uncensored-ai",
+      "language": "Python",
+      "stars": 7104,
+      "description": "Automated hardware auditing and model setup tool for running tuned uncensored LLMs via Ollama.",
+      "use_case": "Streamlines local, private model deployment and tuning on user hardware.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "RitOnchain/awesome-free-ai-apis",
+      "language": "Python",
+      "stars": 3028,
+      "description": "Curated directory indexing 89 verified providers and 458 free AI inference endpoints.",
+      "use_case": "Helps developers source free API quotas for testing and rapid AI prototyping.",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "is_new_today": true
     },
     {
       "repo_name": "ACE-Music/ACE-Music-V1-Flash",
       "language": "Python",
-      "stars": 2704,
-      "description": "Text-to-song full audio generative framework streaming faster than playback speed via looped 2B LM, DiT, and custom audio decoders.",
-      "use_case": "Local real-time music generation optimized for MLX, PyTorch, vLLM, and C++ inference engines.",
+      "stars": 2862,
+      "description": "Fast text-to-music model architecture delivering real-time streaming audio generation across PyTorch, vLLM, and C++.",
+      "use_case": "Enables local, low-latency generation of full music tracks on edge compute.",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "is_new_today": true
     },
     {
       "repo_name": "anomalyco/blood",
       "language": "Multi/Other",
-      "stars": 2077,
-      "description": "A safe systems programming language with zero unsafe blocks, typed effects, value semantics, and a self-hosting compiler.",
-      "use_case": "Guarantees formal memory safety and deterministic execution for low-level infrastructure software.",
+      "stars": 2193,
+      "description": "Systems programming language designed with value semantics, typed effects, and zero unsafe code blocks.",
+      "use_case": "Offers a strict memory-safe alternative for low-level systems engineering.",
       "url": "https://github.com/anomalyco/blood",
-      "is_new_today": true
-    },
-    {
-      "repo_name": "RitOnchain/awesome-free-ai-apis",
-      "language": "Python",
-      "stars": 2962,
-      "description": "Curated index of 89 verified free AI API providers offering up to 458 models.",
-      "use_case": "Accelerates developer prototyping and benchmarking across tier-1 free LLM endpoints.",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "is_new_today": true
     }
   ],
   "tech_news": [
     {
       "headline": "Researcher releases iOS zero-day after no response from Apple",
-      "source": "GitHub / Security Community",
-      "analysis": "Public exploit release increases unpatched window risk for iOS enterprise fleets; security teams should enforce strict mobile device management (MDM) restrictions.",
-      "score": 1683,
+      "source": "Hacker News",
+      "analysis": "Uncoordinated zero-day release poses immediate vulnerability exploitation risks across iOS environments.",
+      "score": 2383,
       "url": "https://github.com/lostfnm/hotd0g",
       "is_new_today": true
     },
     {
       "headline": "OpenPilot 1.0",
-      "source": "Comma.ai Blog",
-      "analysis": "Major production release milestone for open-source autonomous driving software, expanding computer vision driving assistance compatibility.",
-      "score": 515,
+      "source": "Blog",
+      "analysis": "Marks production milestone for open-source automated vehicle control systems.",
+      "score": 1008,
       "url": "https://blog.comma.ai/openpilot1.0/",
       "is_new_today": true
     },
     {
-      "headline": "Go Contributions in the LLM Era",
-      "source": "Go Official Blog",
-      "analysis": "Addresses shifting maintainer dynamics and code quality review pipelines amid AI-assisted code pull request proliferation.",
-      "score": 296,
-      "url": "https://go.dev/blog/llm-era",
+      "headline": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "source": "Press",
+      "analysis": "Highlights corporate firmware manipulation targeting automated product review benchmarking.",
+      "score": 880,
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "is_new_today": true
+    },
+    {
+      "headline": "AI attack tools are making margin calls on tech debt",
+      "source": "Press",
+      "analysis": "Automated offensive AI tools are dramatically reducing the window between vulnerability exposure and exploitation.",
+      "score": 359,
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "is_new_today": true
     }
   ]

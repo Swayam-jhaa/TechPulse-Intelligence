@@ -25,9 +25,9 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Broadcom discloses high-severity VMware vCenter authentication bypass (CVE-2026-123903, EPSS 20.7%) allowing remote admin creation via vmdir (New Today).
-- JetBrains TeamCity authorization bypass (CVE-2026-136858) escalates to a 68.5% EPSS score, posing immediate build pipeline takeover risks.
-- Unpatched iOS zero-day exploit publicly released following vendor disclosure timeline expiration (New Today).
+- Broadcom VMware vCenter Server (CVE-2026-123903) presents a severe 85.24% EPSS exploit probability due to vmdir authentication bypass vulnerabilities.
+- Public release of an unpatched iOS zero-day exploit repository introduces immediate mobile attack exposure.
+- ONLYOFFICE Workspace vulnerability (CVE-2026-142119) enables remote command execution on Linux deployments running Mono.
 
 👉 **[Read Full Daily Intelligence Report (2026-12-16)](reports/2026/12/2026-12-16.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
