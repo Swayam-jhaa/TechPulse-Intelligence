@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-16",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.685,
+    "summary": "The global cyber threat climate remains elevated at HIGH today, matching yesterday's baseline posture due to serious authentication and remote code execution vulnerabilities across core enterprise inf...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-16.json",
+    "md_path": "reports/2026/12/2026-12-16.md"
+  },
+  {
     "date": "2026-12-14",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
