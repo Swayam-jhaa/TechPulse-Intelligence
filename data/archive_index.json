@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-17",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.9922,
+    "summary": "The cybersecurity landscape remains at a HIGH threat level today, driven by a critical authorization bypass vulnerability in Vercel Next.js (CVE-2025-29927) which carries an extremely high EPSS score ...",
+    "cves_count": 5,
+    "ai_count": 3,
+    "tools_count": 2,
+    "news_count": 2,
+    "json_path": "data/2026/12/2026-12-17.json",
+    "md_path": "reports/2026/12/2026-12-17.md"
+  },
+  {
     "date": "2026-12-16",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

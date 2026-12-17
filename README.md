@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-16 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-17 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
 
 ### Highlights
-- Broadcom VMware vCenter Server (CVE-2026-123903) presents a severe 85.24% EPSS exploit probability due to vmdir authentication bypass vulnerabilities.
-- Public release of an unpatched iOS zero-day exploit repository introduces immediate mobile attack exposure.
-- ONLYOFFICE Workspace vulnerability (CVE-2026-142119) enables remote command execution on Linux deployments running Mono.
+- Immediate remediation required for CVE-2025-29927 in Next.js; verify middleware authorization logic to prevent unauthorized access.
+- Apple and Chromium vulnerabilities (CVE-2022-32793, CVE-2022-26771, CVE-2024-3157) underscore the persistent risk of kernel-level memory corruption and sandbox escapes.
+- AI model releases continue to accelerate, with Qwen4-35B-A3B showing significant community adoption and DeepSeek-V4.1-Flash-1214 offering high-performance multimodal capabilities.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-16)](reports/2026/12/2026-12-16.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-17)](reports/2026/12/2026-12-17.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
