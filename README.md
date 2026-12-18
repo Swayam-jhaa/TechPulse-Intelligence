@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-17 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-18 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Immediate remediation required for CVE-2025-29927 in Next.js; verify middleware authorization logic to prevent unauthorized access.
-- Apple and Chromium vulnerabilities (CVE-2022-32793, CVE-2022-26771, CVE-2024-3157) underscore the persistent risk of kernel-level memory corruption and sandbox escapes.
-- AI model releases continue to accelerate, with Qwen4-35B-A3B showing significant community adoption and DeepSeek-V4.1-Flash-1214 offering high-performance multimodal capabilities.
+- NEW: Unauthenticated OS command injection in Barracuda ESG (CVE-2026-151754) presents immediate root compromise risk on perimeter appliances.
+- NEW: High-performance open models DeepSeek-V4.1-Flash-1214 and Qwen4-35B-A3B dominate multimodal open-weights releases.
+- NEW: Open-source desktop AI control agents (Freefall, DeskDive) rapidly gain traction as lightweight open alternatives to proprietary desktop voice/screen agents.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-17)](reports/2026/12/2026-12-17.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-18)](reports/2026/12/2026-12-18.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
