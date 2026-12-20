@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-20",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.035,
+    "summary": "The global threat climate holds steady day-over-day at HIGH, characterized by severe exposure across enterprise infrastructure and unified communications software. Active vulnerabilities in Mitel MiCo...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-20.json",
+    "md_path": "reports/2026/12/2026-12-20.md"
+  },
+  {
     "date": "2026-12-19",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

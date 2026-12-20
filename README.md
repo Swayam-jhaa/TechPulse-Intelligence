@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-19 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-20 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Mitel MiCollab and MiVoice exposed to unauthenticated remote command injection (CVE-2026-146888) and hardcoded credentials (CVE-2026-146879).
-- Acronis Backup plugin for cPanel & WHM patched for local OS command injection (CVE-2026-152079) reaching 59th EPSS percentile.
-- Qwen4-35B-A3B and DeepSeek-V4.1-Flash leading open-weight model traction on Hugging Face.
+- Enterprise communications and backup software face elevated exploitation risk, with Mitel MiCollab and Acronis vulnerabilities reaching up to the 89th EPSS percentile.
+- NEW TODAY: Open-weight multimodal models DeepSeek-V4.1-Flash and Qwen4-35B-A3B surface with massive community adoption and sub-second token generation.
+- NEW TODAY: Community backlash over strict AI safety guardrails prompts the creation of the 'MITNC' permissive software license.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-19)](reports/2026/12/2026-12-19.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-20)](reports/2026/12/2026-12-20.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
