@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-20 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-21 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
 
 ### Highlights
-- Enterprise communications and backup software face elevated exploitation risk, with Mitel MiCollab and Acronis vulnerabilities reaching up to the 89th EPSS percentile.
-- NEW TODAY: Open-weight multimodal models DeepSeek-V4.1-Flash and Qwen4-35B-A3B surface with massive community adoption and sub-second token generation.
-- NEW TODAY: Community backlash over strict AI safety guardrails prompts the creation of the 'MITNC' permissive software license.
+- Critical vulnerabilities in Mitel MiCollab and Acronis Backup require immediate patching due to high EPSS scores and potential for remote code execution.
+- New research highlights significant risks in model merging, where weight averaging can lead to the silent loss of up to 49% of exclusive knowledge from parent models.
+- The AI research community is shifting focus toward 'Weight-Space Programming' as a potential alternative to gradient-based reinforcement learning for post-training.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-20)](reports/2026/12/2026-12-20.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-21)](reports/2026/12/2026-12-21.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---

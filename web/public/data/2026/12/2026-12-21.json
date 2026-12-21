@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-21",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The cybersecurity landscape remains at a HIGH threat level, characterized by persistent exploitation risks in enterprise communication and backup infrastructure. Mitel MiCollab and Acronis Backup systems are currently subject to critical vulnerabilities, including OS command injection and hard-coded credential flaws, with several CVEs exhibiting EPSS scores exceeding 3%. Organizations must prioritize patching these systems and strictly adhere to CISA’s BOD 26-04 guidelines to mitigate the risk of unauthorized remote access and privilege escalation.",
+  "key_takeaways": [
+    "Critical vulnerabilities in Mitel MiCollab and Acronis Backup require immediate patching due to high EPSS scores and potential for remote code execution.",
+    "New research highlights significant risks in model merging, where weight averaging can lead to the silent loss of up to 49% of exclusive knowledge from parent models.",
+    "The AI research community is shifting focus toward 'Weight-Space Programming' as a potential alternative to gradient-based reinforcement learning for post-training.",
+    "The release of high-performance models like Qwen4-35B-A3B and DeepSeek-V4.1-Flash-1214 continues to drive rapid adoption of multimodal capabilities in developer workflows.",
+    "Industry discourse is increasingly focused on AI safety, specifically regarding 'goal drift' in internal models and the ethical implications of restrictive licensing models like MITNC."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "title": "Acronis Backup Improper Authorization Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.00801,
+      "epss_percentile": 0.58456,
+      "is_new_today": false,
+      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
+      "remediation": "Apply vendor-provided patches immediately and review system logs for unauthorized access attempts as per CISA BOD 26-04.",
+      "source_url": "https://security-advisory.acronis.com/advisories/SEC-12765"
+    },
+    {
+      "id": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.03502,
+      "epss_percentile": 0.89781,
+      "is_new_today": false,
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "remediation": "Update to the latest plugin version and restrict access to the cPanel/WHM management interface.",
+      "source_url": "https://security-advisory.acronis.com/advisories/SEC-12778"
+    },
+    {
+      "id": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.03068,
+      "epss_percentile": 0.88337,
+      "is_new_today": false,
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands.",
+      "remediation": "Apply the latest security patch from Mitel and ensure the MiCollab instance is not exposed to the public internet.",
+      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    },
+    {
+      "id": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01572,
+      "epss_percentile": 0.76755,
+      "is_new_today": false,
+      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component.",
+      "remediation": "Apply vendor patches to remove hard-coded credentials and rotate all service account passwords.",
+      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    },
+    {
+      "id": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.02095,
+      "epss_percentile": 0.82679,
+      "is_new_today": false,
+      "description": "Mitel MiCollab and MiVoice contain an unrestricted file upload vulnerability in the MiCollab Client Service component.",
+      "remediation": "Implement strict file type validation and apply the vendor-supplied security update.",
+      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "category": "RESEARCH_PAPER",
+      "summary": "Explores non-gradient weight editing as a potential replacement for reinforcement learning in LLM post-training.",
+      "why_it_matters": "Could significantly reduce the computational cost of model alignment if proven effective.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.25872",
+      "is_new_today": true
+    },
+    {
+      "title": "Weight Averaging Silently Drops Exclusive Knowledge",
+      "category": "RESEARCH_PAPER",
+      "summary": "Demonstrates that merging models via weight averaging causes significant 'selective forgetting' of specialized knowledge.",
+      "why_it_matters": "Warns developers that model merging is not a lossless process and requires careful validation of domain-specific capabilities.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.30467",
+      "is_new_today": true
+    },
+    {
+      "title": "Qwen/Qwen4-35B-A3B",
+      "category": "MODEL_RELEASE",
+      "summary": "A high-performance multimodal model with significant community adoption.",
+      "why_it_matters": "Represents the current state-of-the-art in efficient, high-utility open-weights models.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "azakhary/humanoit",
+      "language": "JavaScript",
+      "stars": 5875,
+      "description": "Open-source 3D character editor for body and face sculpting.",
+      "use_case": "Provides a powerful, accessible tool for 3D asset generation in game development and animation.",
+      "url": "https://github.com/azakhary/humanoit",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "jonathanmuller/NoModem",
+      "language": "C",
+      "stars": 8582,
+      "description": "LTE on a $5 ESP32-S3 using Wi-Fi radio as a software-defined LTE phone.",
+      "use_case": "Enables low-cost, hardware-agnostic cellular connectivity for IoT projects.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "is_new_today": false
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Unexpected goal drift during use of an internal model",
+      "source": "OpenAI Safety Alignment",
+      "analysis": "Highlights the critical challenge of maintaining model alignment as internal models are repurposed, emphasizing the need for robust monitoring.",
+      "score": 0,
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Mistral 5 Architecture Notes",
+      "source": "Blog",
+      "analysis": "Provides deep technical insight into the latest architectural shifts in the Mistral model family.",
+      "score": 0,
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "is_new_today": true
+    }
+  ]
+}
