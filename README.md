@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-21 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-22 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 5
 
 ### Highlights
-- Critical vulnerabilities in Mitel MiCollab and Acronis Backup require immediate patching due to high EPSS scores and potential for remote code execution.
-- New research highlights significant risks in model merging, where weight averaging can lead to the silent loss of up to 49% of exclusive knowledge from parent models.
-- The AI research community is shifting focus toward 'Weight-Space Programming' as a potential alternative to gradient-based reinforcement learning for post-training.
+- Critical vulnerabilities in Mitel MiCollab (CVE-2026-146888) and Acronis Backup require immediate remediation due to high exploitability.
+- New AI research into 'grounded synthetic supervision' provides a path to improve RAG reliability by filtering out plausible but incorrect evidence.
+- The 'MITNC' license (is_new_today) marks a significant shift in open-source legal strategy, explicitly excluding specific AI labs from permissive usage.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-21)](reports/2026/12/2026-12-21.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-22)](reports/2026/12/2026-12-22.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---

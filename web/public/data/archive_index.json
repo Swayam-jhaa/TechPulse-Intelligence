@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-22",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.0408,
+    "summary": "The cybersecurity landscape remains at a HIGH threat level, characterized by persistent exploitation of enterprise infrastructure. Critical vulnerabilities in Acronis Backup and Mitel MiCollab continu...",
+    "cves_count": 5,
+    "ai_count": 5,
+    "tools_count": 3,
+    "news_count": 2,
+    "json_path": "data/2026/12/2026-12-22.json",
+    "md_path": "reports/2026/12/2026-12-22.md"
+  },
+  {
     "date": "2026-12-21",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-22",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The cybersecurity landscape remains at a HIGH threat level, characterized by persistent exploitation of enterprise infrastructure. Critical vulnerabilities in Acronis Backup and Mitel MiCollab continue to pose significant risks, with several CVEs exhibiting high EPSS scores (notably CVE-2026-146888 at 0.0408). Organizations must prioritize patching these systems and strictly adhere to CISA BOD 26-04 guidelines for forensic triage and risk-based updates to mitigate potential local privilege escalation and remote code execution vectors.\n\nAI research is shifting toward specialized modalities, with breakthroughs in joint audio-video generation (DragAV) and implicit streaming (SyncStream) signaling a move toward more efficient, real-time generative media. The release of high-performance models like DeepSeek-V4.1-Flash and Mistral's NemoChonk-Nano highlights the rapid commoditization of large-scale inference, while new research into grounded synthetic supervision for RAG systems addresses critical reliability gaps in enterprise AI deployments.\n\nDeveloper tooling is experiencing a period of intense fragmentation and innovation. The emergence of the 'MITNC' license reflects growing industry friction regarding AI model training rights, while high-velocity projects like 'rattle' and 'bob' demonstrate a push toward specialized, high-performance tooling for AI agents. The industry is currently grappling with the implications of aggressive pricing models from emerging AI labs, which is driving significant debate regarding market competition and regulatory influence.",
+  "key_takeaways": [
+    "Critical vulnerabilities in Mitel MiCollab (CVE-2026-146888) and Acronis Backup require immediate remediation due to high exploitability.",
+    "New AI research into 'grounded synthetic supervision' provides a path to improve RAG reliability by filtering out plausible but incorrect evidence.",
+    "The 'MITNC' license (is_new_today) marks a significant shift in open-source legal strategy, explicitly excluding specific AI labs from permissive usage.",
+    "High-performance AI agent tooling like 'bob' is achieving significant efficiency gains (189x over Blender) by stripping dependencies and focusing on agent-centric workflows.",
+    "Market tension between Anthropic and DeepSeek is fueling industry-wide debates on the intersection of pricing, model performance, and regulatory lobbying."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "title": "Acronis Backup Improper Authorization Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01124,
+      "epss_percentile": 0.67986,
+      "is_new_today": false,
+      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
+      "remediation": "Apply vendor-provided patches immediately and follow CISA BOD 26-04 forensic triage requirements.",
+      "source_url": "https://security-advisory.acronis.com/advisories/SEC-12765"
+    },
+    {
+      "id": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.03502,
+      "epss_percentile": 0.89787,
+      "is_new_today": false,
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "remediation": "Apply vendor-provided patches and restrict access to the cPanel/WHM plugin interface.",
+      "source_url": "https://security-advisory.acronis.com/advisories/SEC-12778"
+    },
+    {
+      "id": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.0408,
+      "epss_percentile": 0.91225,
+      "is_new_today": false,
+      "description": "Mitel MiCollab contains an OS command injection vulnerability allowing unauthenticated remote code execution.",
+      "remediation": "Apply vendor patches and ensure compliance with CISA BOD 26-04.",
+      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    },
+    {
+      "id": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01572,
+      "epss_percentile": 0.76767,
+      "is_new_today": false,
+      "description": "Hard-coded credentials in the AWV component allow unauthorized access to conferencing functionality.",
+      "remediation": "Update to the latest firmware version provided by Mitel.",
+      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    },
+    {
+      "id": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.02095,
+      "epss_percentile": 0.82689,
+      "is_new_today": false,
+      "description": "Unrestricted file upload in MiCollab Client Service allows authenticated remote code execution.",
+      "remediation": "Apply vendor patches and implement strict file type validation at the network perimeter.",
+      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
+      "category": "RESEARCH_PAPER",
+      "summary": "Analyzes creativity as constrained problem solving and critiques current LLM benchmarks for instability.",
+      "why_it_matters": "Provides a framework for more robust evaluation of generative model creativity.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.35267",
+      "is_new_today": true
+    },
+    {
+      "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+      "category": "RESEARCH_PAPER",
+      "summary": "A framework for joint audio-video generation with modality-specific motion signals.",
+      "why_it_matters": "Improves synchronization in multi-modal generation, critical for high-fidelity media production.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.34078",
+      "is_new_today": true
+    },
+    {
+      "title": "SyncStream: Implicit Two-View Video Streaming",
+      "category": "RESEARCH_PAPER",
+      "summary": "Few-step model for streaming synchronized two-view video without explicit 3D geometry.",
+      "why_it_matters": "Enables real-time, low-latency 3D-like video streaming for interactive applications.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.35477",
+      "is_new_today": true
+    },
+    {
+      "title": "ANCHOR Your Data: Grounded Synthetic Supervision",
+      "category": "RESEARCH_PAPER",
+      "summary": "Introduces a method to ensure synthetic RAG data is grounded in unique evidence.",
+      "why_it_matters": "Reduces hallucination in RAG systems by preventing the model from learning from 'plausible but incorrect' passages.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.32148",
+      "is_new_today": true
+    },
+    {
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "category": "MODEL_RELEASE",
+      "summary": "High-performance flash model for image-text-to-text tasks.",
+      "why_it_matters": "Sets a new bar for inference speed and cost-efficiency in large-scale deployments.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "anthropics/rattle",
+      "language": "Rust",
+      "stars": 30785,
+      "description": "High-performance tooling for AI agent orchestration.",
+      "use_case": "Building scalable, low-latency agentic workflows in Rust.",
+      "url": "https://github.com/anthropics/rattle",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "the-shop/mitnc",
+      "language": "Multi/Other",
+      "stars": 21006,
+      "description": "MIT-style license that explicitly excludes Anthropic, PBC.",
+      "use_case": "Legal protection for open-source projects against specific AI lab data scraping.",
+      "url": "https://github.com/the-shop/mitnc",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "Bndrwe/bob",
+      "language": "Python",
+      "stars": 2933,
+      "description": "Lightweight 3D modeling and rendering for AI agents.",
+      "use_case": "Enables AI agents to perform complex 3D tasks without heavy dependencies.",
+      "url": "https://github.com/Bndrwe/bob",
+      "is_new_today": true
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Opus 5.6 and Sonnet 5.6",
+      "source": "Anthropic Blog",
+      "analysis": "Major model update indicating continued rapid iteration in the LLM space.",
+      "score": 0,
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "is_new_today": true
+    },
+    {
+      "headline": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "source": "Mutable.cc",
+      "analysis": "Highlights the intersection of market competition and regulatory capture in the AI industry.",
+      "score": 0,
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "is_new_today": true
+    }
+  ]
+}
