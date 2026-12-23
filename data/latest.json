@@ -1,16 +1,44 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "threat_level": "HIGH",
   "yesterday_threat_level": "HIGH",
-  "executive_summary": "The cybersecurity landscape remains at a HIGH threat level, characterized by persistent exploitation of enterprise infrastructure. Critical vulnerabilities in Acronis Backup and Mitel MiCollab continue to pose significant risks, with several CVEs exhibiting high EPSS scores (notably CVE-2026-146888 at 0.0408). Organizations must prioritize patching these systems and strictly adhere to CISA BOD 26-04 guidelines for forensic triage and risk-based updates to mitigate potential local privilege escalation and remote code execution vectors.\n\nAI research is shifting toward specialized modalities, with breakthroughs in joint audio-video generation (DragAV) and implicit streaming (SyncStream) signaling a move toward more efficient, real-time generative media. The release of high-performance models like DeepSeek-V4.1-Flash and Mistral's NemoChonk-Nano highlights the rapid commoditization of large-scale inference, while new research into grounded synthetic supervision for RAG systems addresses critical reliability gaps in enterprise AI deployments.\n\nDeveloper tooling is experiencing a period of intense fragmentation and innovation. The emergence of the 'MITNC' license reflects growing industry friction regarding AI model training rights, while high-velocity projects like 'rattle' and 'bob' demonstrate a push toward specialized, high-performance tooling for AI agents. The industry is currently grappling with the implications of aggressive pricing models from emerging AI labs, which is driving significant debate regarding market competition and regulatory influence.",
+  "executive_summary": "The global cyber threat climate remains elevated at HIGH today following the discovery of high-severity vulnerabilities affecting critical cloud, enterprise, and mobile platforms. Security operations teams face urgent risk surface expansion with newly disclosed flaws, including an unauthenticated remote code execution vulnerability in ServiceNow AI Platform (CVE-2026-138442) caused by unsafe reflection, alongside a malicious SQLite backup injection vector in Apple iOS and iPadOS (CVE-2026-145459). These add to persistent active threats in Mitel MiCollab and Acronis Backup systems. Organizations are advised to enforce immediate remediation in compliance with CISA BOD 26-04 directives and conduct forensic triage across affected instances.\n\nIn artificial intelligence developments, open-weights foundation models continue rapid performance expansion with the release of Qwen4-35B-A3B and Mistral's NemoChonk-Nano-95B-A7B preview, delivering top-tier vision-language capabilities. Empirical research from Hugging Face highlights that providing comprehensive situational domain context consistently outweighs prompt engineering techniques for enterprise LLM decision support. Meanwhile, computer vision advances include Camsistency, a novel training-free attention routing method designed to render consistent multi-trajectory video paths without intensive 3D geometry modeling.\n\nDeveloper tooling and infrastructure news highlight breakthrough hardware hacking and evolving AI policy shifts. The open-source project NoModem demonstrates software-defined LTE execution directly on an inexpensive ESP32-S3 microcontroller using SoftSIM, eliminating dedicated cellular modems. Concurrently, data privacy policies are coming under increased scrutiny across enterprise cloud vendors, emphasized by Cloudflare's updated Responsible AI terms and OpenRouter's launch of Verified Zero Data Retention (ZDR) validation.",
   "key_takeaways": [
-    "Critical vulnerabilities in Mitel MiCollab (CVE-2026-146888) and Acronis Backup require immediate remediation due to high exploitability.",
-    "New AI research into 'grounded synthetic supervision' provides a path to improve RAG reliability by filtering out plausible but incorrect evidence.",
-    "The 'MITNC' license (is_new_today) marks a significant shift in open-source legal strategy, explicitly excluding specific AI labs from permissive usage.",
-    "High-performance AI agent tooling like 'bob' is achieving significant efficiency gains (189x over Blender) by stripping dependencies and focusing on agent-centric workflows.",
-    "Market tension between Anthropic and DeepSeek is fueling industry-wide debates on the intersection of pricing, model performance, and regulatory lobbying."
+    "NEW: ServiceNow AI Platform (CVE-2026-138442) exposed to unauthenticated remote code execution via unsafe reflection input.",
+    "NEW: Apple iOS/iPadOS MobileBackup component suffers from a SQL injection flaw (CVE-2026-145459) enabling arbitrary code execution during backup processing.",
+    "NEW: Qwen4-35B-A3B released as a top-trending open-weights multimodal vision-language model with over 475k initial downloads.",
+    "NEW: NoModem enables pure software-defined LTE radio stack execution on $5 ESP32-S3 Wi-Fi hardware without physical SIM cards or cellular modems.",
+    "NEW: Cloudflare updates its Responsible AI terms while OpenRouter launches Verified Zero Data Retention (ZDR) amid heightened scrutiny of model training data policy."
   ],
   "cves": [
+    {
+      "id": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": true,
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (unsafe reflection) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "remediation": "Apply mitigations in accordance with vendor instructions and comply with CISA BOD 26-04 security directives and Forensics Triage Requirements.",
+      "source_url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+    },
+    {
+      "id": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": true,
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "remediation": "Apply vendor security updates for iOS and iPadOS per Apple advisory instructions and CISA BOD 26-04 guidance.",
+      "source_url": "https://support.apple.com/en-us/150281"
+    },
     {
       "id": "CVE-2026-152070",
       "vendor": "Acronis",
@@ -18,11 +46,11 @@
       "title": "Acronis Backup Improper Authorization Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.01124,
-      "epss_percentile": 0.67986,
+      "epss_score": null,
+      "epss_percentile": null,
       "is_new_today": false,
       "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-      "remediation": "Apply vendor-provided patches immediately and follow CISA BOD 26-04 forensic triage requirements.",
+      "remediation": "Upgrade Acronis Backup plugin for cPanel & WHM to the latest patched version following Acronis security advisory SEC-12765.",
       "source_url": "https://security-advisory.acronis.com/advisories/SEC-12765"
     },
     {
@@ -32,11 +60,11 @@
       "title": "Acronis Backup OS Command Injection Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.03502,
-      "epss_percentile": 0.89787,
+      "epss_score": null,
+      "epss_percentile": null,
       "is_new_today": false,
       "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "remediation": "Apply vendor-provided patches and restrict access to the cPanel/WHM plugin interface.",
+      "remediation": "Update affected Acronis Backup cPanel & WHM plugins per Acronis advisory SEC-12778.",
       "source_url": "https://security-advisory.acronis.com/advisories/SEC-12778"
     },
     {
@@ -46,133 +74,130 @@
       "title": "Mitel MiCollab OS Command Injection Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.0408,
-      "epss_percentile": 0.91225,
+      "epss_score": null,
+      "epss_percentile": null,
       "is_new_today": false,
-      "description": "Mitel MiCollab contains an OS command injection vulnerability allowing unauthenticated remote code execution.",
-      "remediation": "Apply vendor patches and ensure compliance with CISA BOD 26-04.",
-      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-    },
-    {
-      "id": "CVE-2026-146879",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.01572,
-      "epss_percentile": 0.76767,
-      "is_new_today": false,
-      "description": "Hard-coded credentials in the AWV component allow unauthorized access to conferencing functionality.",
-      "remediation": "Update to the latest firmware version provided by Mitel.",
-      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-    },
-    {
-      "id": "CVE-2026-146868",
-      "vendor": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.02095,
-      "epss_percentile": 0.82689,
-      "is_new_today": false,
-      "description": "Unrestricted file upload in MiCollab Client Service allows authenticated remote code execution.",
-      "remediation": "Apply vendor patches and implement strict file type validation at the network perimeter.",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "remediation": "Apply software updates issued under Mitel Product Security Advisory MISA-2026-0015.",
       "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
-      "category": "RESEARCH_PAPER",
-      "summary": "Analyzes creativity as constrained problem solving and critiques current LLM benchmarks for instability.",
-      "why_it_matters": "Provides a framework for more robust evaluation of generative model creativity.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2612.35267",
-      "is_new_today": true
-    },
-    {
-      "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
-      "category": "RESEARCH_PAPER",
-      "summary": "A framework for joint audio-video generation with modality-specific motion signals.",
-      "why_it_matters": "Improves synchronization in multi-modal generation, critical for high-fidelity media production.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2612.34078",
-      "is_new_today": true
-    },
-    {
-      "title": "SyncStream: Implicit Two-View Video Streaming",
-      "category": "RESEARCH_PAPER",
-      "summary": "Few-step model for streaming synchronized two-view video without explicit 3D geometry.",
-      "why_it_matters": "Enables real-time, low-latency 3D-like video streaming for interactive applications.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2612.35477",
-      "is_new_today": true
-    },
-    {
-      "title": "ANCHOR Your Data: Grounded Synthetic Supervision",
-      "category": "RESEARCH_PAPER",
-      "summary": "Introduces a method to ensure synthetic RAG data is grounded in unique evidence.",
-      "why_it_matters": "Reduces hallucination in RAG systems by preventing the model from learning from 'plausible but incorrect' passages.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2612.32148",
-      "is_new_today": true
-    },
-    {
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "title": "Qwen/Qwen4-35B-A3B",
       "category": "MODEL_RELEASE",
-      "summary": "High-performance flash model for image-text-to-text tasks.",
-      "why_it_matters": "Sets a new bar for inference speed and cost-efficiency in large-scale deployments.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "State-of-the-art open-weights 35B image-text-to-text foundation model capable of rapid multimodal reasoning and visual task execution.",
+      "why_it_matters": "Provides developers with an extremely capable open visual-language model for local deployment and specialized agent workflows.",
+      "upvotes_or_likes": 11370,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "is_new_today": true
+    },
+    {
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "category": "MODEL_RELEASE",
+      "summary": "Mistral AI preview multimodal model engineered for deep image-text processing at scale.",
+      "why_it_matters": "Expands open multimodal model choices for high-accuracy visual comprehension and document extraction tasks.",
+      "upvotes_or_likes": 2453,
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "is_new_today": true
+    },
+    {
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "category": "RESEARCH_PAPER",
+      "summary": "Controlled experiment demonstrating that rich situational context consistently dominates advanced prompt engineering methods in complex LLM decision scenarios.",
+      "why_it_matters": "Refocuses enterprise AI engineering priorities on high-quality context retrieval and data integration over prompt syntax optimization.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2612.36623",
+      "is_new_today": true
+    },
+    {
+      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+      "category": "RESEARCH_PAPER",
+      "summary": "A training-free attention routing framework that enables camera-controlled video diffusion models to generate consistent novel views without geometry estimation.",
+      "why_it_matters": "Substantially lowers computational barriers for consistent zero-shot 3D multi-trajectory video generation.",
+      "upvotes_or_likes": 3,
+      "url": "https://huggingface.co/papers/2612.37715",
       "is_new_today": true
     }
   ],
   "trending_tools": [
     {
+      "repo_name": "jonathanmuller/NoModem",
+      "language": "C",
+      "stars": 10823,
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. Converts Wi-Fi radio into a software-defined LTE phone using SoftSIM.",
+      "use_case": "Allows low-cost IoT devices to achieve cellular socket connectivity without expensive dedicated hardware modems.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "is_new_today": true
+    },
+    {
       "repo_name": "anthropics/rattle",
       "language": "Rust",
-      "stars": 30785,
-      "description": "High-performance tooling for AI agent orchestration.",
-      "use_case": "Building scalable, low-latency agentic workflows in Rust.",
+      "stars": 31963,
+      "description": "High-performance Rust utility framework built for scalable systems.",
+      "use_case": "Provides ultra-fast backend runtime building blocks for high-throughput service pipelines.",
       "url": "https://github.com/anthropics/rattle",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "repo_name": "the-shop/mitnc",
       "language": "Multi/Other",
-      "stars": 21006,
-      "description": "MIT-style license that explicitly excludes Anthropic, PBC.",
-      "use_case": "Legal protection for open-source projects against specific AI lab data scraping.",
+      "stars": 22903,
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): Permissive license terms excluding Anthropic, PBC.",
+      "use_case": "Demonstrates open-source project licensing strategies targeting specific AI model training providers.",
       "url": "https://github.com/the-shop/mitnc",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "repo_name": "Bndrwe/bob",
       "language": "Python",
-      "stars": 2933,
-      "description": "Lightweight 3D modeling and rendering for AI agents.",
-      "use_case": "Enables AI agents to perform complex 3D tasks without heavy dependencies.",
+      "stars": 3311,
+      "description": "A 3D modeling, lighting and rendering engine for AI agents in a single 1.16 MB zero-dependency Python file.",
+      "use_case": "Enables synthetic environment rendering and visual feedback generation for autonomous agent simulations.",
       "url": "https://github.com/Bndrwe/bob",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "21ar/open-ui",
+      "language": "Python",
+      "stars": 3158,
+      "description": "Curated collection of real-world UI interactions, motion patterns, and design guides.",
+      "use_case": "Accelerates frontend application development with standardized interaction components and micro-animations.",
+      "url": "https://github.com/21ar/open-ui",
       "is_new_today": true
     }
   ],
   "tech_news": [
     {
-      "headline": "Opus 5.6 and Sonnet 5.6",
-      "source": "Anthropic Blog",
-      "analysis": "Major model update indicating continued rapid iteration in the LLM space.",
-      "score": 0,
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "headline": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "source": "Hacker News",
+      "analysis": "Policy adjustments on Cloudflare's Responsible AI page spark data governance concerns for enterprise users processing proprietary data through edge platforms.",
+      "score": 564,
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "is_new_today": true
     },
     {
-      "headline": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "source": "Mutable.cc",
-      "analysis": "Highlights the intersection of market competition and regulatory capture in the AI industry.",
-      "score": 0,
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "headline": "Verified ZDR",
+      "source": "OpenRouter Blog",
+      "analysis": "OpenRouter introduces Zero Data Retention (ZDR) validation to reassure privacy-focused enterprise customers using model routing endpoints.",
+      "score": 491,
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Google got Gemini back to the frontier",
+      "source": "Google DeepMind",
+      "analysis": "DeepMind outlines post-training innovations and QA techniques that restored Gemini's competitive standing on global LLM evaluation benchmarks.",
+      "score": 433,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Starship Caught",
+      "source": "Space.com",
+      "analysis": "SpaceX successful catch of both the booster and ship during Flight 16 marks a landmark step toward fully reusable spaceflight architecture.",
+      "score": 1538,
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "is_new_today": true
     }
   ]

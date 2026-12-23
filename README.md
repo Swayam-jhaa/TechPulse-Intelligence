@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-22 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-23 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 5
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Critical vulnerabilities in Mitel MiCollab (CVE-2026-146888) and Acronis Backup require immediate remediation due to high exploitability.
-- New AI research into 'grounded synthetic supervision' provides a path to improve RAG reliability by filtering out plausible but incorrect evidence.
-- The 'MITNC' license (is_new_today) marks a significant shift in open-source legal strategy, explicitly excluding specific AI labs from permissive usage.
+- NEW: ServiceNow AI Platform (CVE-2026-138442) exposed to unauthenticated remote code execution via unsafe reflection input.
+- NEW: Apple iOS/iPadOS MobileBackup component suffers from a SQL injection flaw (CVE-2026-145459) enabling arbitrary code execution during backup processing.
+- NEW: Qwen4-35B-A3B released as a top-trending open-weights multimodal vision-language model with over 475k initial downloads.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-22)](reports/2026/12/2026-12-22.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-23)](reports/2026/12/2026-12-23.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
