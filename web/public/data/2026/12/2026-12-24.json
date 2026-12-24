@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-24",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The enterprise cyber threat climate remains elevated at HIGH today, holding steady day-over-day as critical remote code execution and authentication bypass vulnerabilities emerge in public-facing platforms. Leading today's risk telemetry is an unauthenticated OS command injection flaw in Six Apart Movable Type (CVE-2026-125615), carrying an EPSS exploit probability score of 26.4% (98th percentile). Concurrently, Quantum CatDV Server addresses a severe authentication bypass (CVE-2026-156441) allowing remote unauthenticated account creation up to administrative privileges, alongside an SQL injection flaw (CVE-2026-156442). Security teams must also monitor ServiceNow AI Platform's unsafe reflection flaw (CVE-2026-138442) which permits sandbox escape. Immediate patching and compliance with CISA BOD 26-04 guidance are strongly mandated.",
+  "key_takeaways": [
+    "CVE-2026-125615 in Six Apart Movable Type presents a high risk of immediate exploitation with an EPSS score of 26.4% (98th percentile) for unauthenticated RCE.",
+    "Quantum CatDV Server released urgent fixes for CVE-2026-156441, an unauthenticated admin account creation vulnerability.",
+    "DeepSeek-V4.1-Flash-1214 and Meta's Muse-Glimmer-1.5-30B highlight accelerated open-weight multimodal model releases.",
+    "PycKamil/skyfall launched as a local-first macOS agent, utilizing Apple Core AI and Gemma for privacy-conscious screen automation.",
+    "Fermion Research published Neutrino-2, compressing a 26B frontier reasoning model into a 4.8 GB footprint for on-device deployment."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.26413,
+      "epss_percentile": 0.98109,
+      "is_new_today": true,
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "remediation": "Apply mitigations in accordance with vendor instructions and comply with CISA BOD 26-04 guidance.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+      "id": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.00817,
+      "epss_percentile": 0.59096,
+      "is_new_today": true,
+      "description": "Quantum CatDV Server contains a missing authentication vulnerability that allows a remote unauthenticated attacker to create an administrative user account and gain authenticated application access.",
+      "remediation": "Update Quantum CatDV Server to the latest release following official release notes and CISA BOD 26-04 directives.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "id": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.00457,
+      "epss_percentile": 0.41259,
+      "is_new_today": true,
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements in an SQL command vulnerability allowing authenticated privileged users to compromise application integrity and confidentiality.",
+      "remediation": "Apply vendor-supplied patches and restrict database management endpoints per BOD 26-04.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "id": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.00759,
+      "epss_percentile": 0.5719,
+      "is_new_today": true,
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows remote unauthenticated attackers to obtain sensitive information through list endpoints.",
+      "remediation": "Upgrade Movable Type Data API components to patched versions.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
+    {
+      "id": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.02836,
+      "epss_percentile": 0.87443,
+      "is_new_today": false,
+      "description": "ServiceNow AI Platform contains an unsafe reflection vulnerability allowing an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "remediation": "Apply ServiceNow KB3241765 patch immediately.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "category": "MODEL_RELEASE",
+      "summary": "High-throughput multimodal image-text-to-text model optimized for rapid inference and large-scale deployment.",
+      "why_it_matters": "Delivers state-of-the-art visual reasoning speed, serving as a primary open-weights baseline for production multimodal workflows.",
+      "upvotes_or_likes": 4924,
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "is_new_today": true
+    },
+    {
+      "title": "Muse-Glimmer-1.5-30B",
+      "category": "MODEL_RELEASE",
+      "summary": "Meta's 30B parameter vision-language model engineered for complex visual understanding.",
+      "why_it_matters": "Offers enterprise-grade 30B multimodal reasoning in open weights for resource-conscious deployments.",
+      "upvotes_or_likes": 1720,
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "is_new_today": true
+    },
+    {
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "category": "RESEARCH_PAPER",
+      "summary": "An open-source coordination framework allowing LLM coding agents to operate across extended multi-session loops without context window degradation.",
+      "why_it_matters": "Enables persistent autonomous software engineering loops across heterogeneous model providers while mitigating context limits.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2612.39690",
+      "is_new_today": true
+    },
+    {
+      "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+      "category": "RESEARCH_PAPER",
+      "summary": "Anchors 3D Gaussian Splatting identity features to explicit 3D object geometry rather than rendered 2D image-space masks.",
+      "why_it_matters": "Substantially improves 3D object decomposition and manipulation in interactive spatial computing and simulator environments.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2612.33904",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "PycKamil/skyfall",
+      "language": "Swift",
+      "stars": 2378,
+      "description": "Local-first macOS computer-use agent powered by Gemma and Apple Core AI.",
+      "use_case": "Provides on-device UI computer use automation without streaming sensitive desktop telemetry to external cloud endpoints.",
+      "url": "https://github.com/PycKamil/skyfall",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "Taichu-AI/ZDTaichu5.1-4B",
+      "language": "Python",
+      "stars": 2520,
+      "description": "Multimodal foundation model for physical world understanding and long-horizon embodied action.",
+      "use_case": "Compact 4B parameter architecture enabling real-time physical AI and robotics manipulation.",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "the-shop/mitnc",
+      "language": "Multi/Other",
+      "stars": 23832,
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): Permissive terms excluding Anthropic, PBC.",
+      "use_case": "Demonstrates evolving legal friction and vendor-targeted licensing modifications within open-source AI tooling.",
+      "url": "https://github.com/the-shop/mitnc",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "Bndrwe/bob",
+      "language": "Python",
+      "stars": 3665,
+      "description": "Single-file 1.16 MB 3D modeling, lighting, and rendering engine built for AI agents.",
+      "use_case": "Offers zero-dependency graphics rendering tailormade for programmatically generated agent synthetic vision.",
+      "url": "https://github.com/Bndrwe/bob",
+      "is_new_today": false
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "We are entering the software singularity",
+      "source": "Boris Cherny Blog",
+      "analysis": "Analyzes the shift toward AI-generated software surpassing human review capacity, urging a transition to automated verification architectures.",
+      "score": 743,
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "is_new_today": true
+    },
+    {
+      "headline": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "source": "Fermion Research",
+      "analysis": "Achieves frontier-grade reasoning performance within a 4.8 GB memory footprint, unlocking localized complex reasoning on edge computing hardware.",
+      "score": 394,
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Shellvetica",
+      "source": "EIEIO Games",
+      "analysis": "Surfaces high developer interest in innovative terminal UI renderers and minimalist CLI UX design paradigms.",
+      "score": 1159,
+      "url": "https://eieio.games/shellvetica/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "source": "Hacker News",
+      "analysis": "Provides quantitative sentiment monitoring across community developer forums regarding frontier AI vendors and open weights releases.",
+      "score": 449,
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "is_new_today": true
+    }
+  ]
+}

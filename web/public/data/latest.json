@@ -1,16 +1,72 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "threat_level": "HIGH",
   "yesterday_threat_level": "HIGH",
-  "executive_summary": "The global cyber threat climate remains elevated at HIGH today following the discovery of high-severity vulnerabilities affecting critical cloud, enterprise, and mobile platforms. Security operations teams face urgent risk surface expansion with newly disclosed flaws, including an unauthenticated remote code execution vulnerability in ServiceNow AI Platform (CVE-2026-138442) caused by unsafe reflection, alongside a malicious SQLite backup injection vector in Apple iOS and iPadOS (CVE-2026-145459). These add to persistent active threats in Mitel MiCollab and Acronis Backup systems. Organizations are advised to enforce immediate remediation in compliance with CISA BOD 26-04 directives and conduct forensic triage across affected instances.\n\nIn artificial intelligence developments, open-weights foundation models continue rapid performance expansion with the release of Qwen4-35B-A3B and Mistral's NemoChonk-Nano-95B-A7B preview, delivering top-tier vision-language capabilities. Empirical research from Hugging Face highlights that providing comprehensive situational domain context consistently outweighs prompt engineering techniques for enterprise LLM decision support. Meanwhile, computer vision advances include Camsistency, a novel training-free attention routing method designed to render consistent multi-trajectory video paths without intensive 3D geometry modeling.\n\nDeveloper tooling and infrastructure news highlight breakthrough hardware hacking and evolving AI policy shifts. The open-source project NoModem demonstrates software-defined LTE execution directly on an inexpensive ESP32-S3 microcontroller using SoftSIM, eliminating dedicated cellular modems. Concurrently, data privacy policies are coming under increased scrutiny across enterprise cloud vendors, emphasized by Cloudflare's updated Responsible AI terms and OpenRouter's launch of Verified Zero Data Retention (ZDR) validation.",
+  "executive_summary": "The enterprise cyber threat climate remains elevated at HIGH today, holding steady day-over-day as critical remote code execution and authentication bypass vulnerabilities emerge in public-facing platforms. Leading today's risk telemetry is an unauthenticated OS command injection flaw in Six Apart Movable Type (CVE-2026-125615), carrying an EPSS exploit probability score of 26.4% (98th percentile). Concurrently, Quantum CatDV Server addresses a severe authentication bypass (CVE-2026-156441) allowing remote unauthenticated account creation up to administrative privileges, alongside an SQL injection flaw (CVE-2026-156442). Security teams must also monitor ServiceNow AI Platform's unsafe reflection flaw (CVE-2026-138442) which permits sandbox escape. Immediate patching and compliance with CISA BOD 26-04 guidance are strongly mandated.",
   "key_takeaways": [
-    "NEW: ServiceNow AI Platform (CVE-2026-138442) exposed to unauthenticated remote code execution via unsafe reflection input.",
-    "NEW: Apple iOS/iPadOS MobileBackup component suffers from a SQL injection flaw (CVE-2026-145459) enabling arbitrary code execution during backup processing.",
-    "NEW: Qwen4-35B-A3B released as a top-trending open-weights multimodal vision-language model with over 475k initial downloads.",
-    "NEW: NoModem enables pure software-defined LTE radio stack execution on $5 ESP32-S3 Wi-Fi hardware without physical SIM cards or cellular modems.",
-    "NEW: Cloudflare updates its Responsible AI terms while OpenRouter launches Verified Zero Data Retention (ZDR) amid heightened scrutiny of model training data policy."
+    "CVE-2026-125615 in Six Apart Movable Type presents a high risk of immediate exploitation with an EPSS score of 26.4% (98th percentile) for unauthenticated RCE.",
+    "Quantum CatDV Server released urgent fixes for CVE-2026-156441, an unauthenticated admin account creation vulnerability.",
+    "DeepSeek-V4.1-Flash-1214 and Meta's Muse-Glimmer-1.5-30B highlight accelerated open-weight multimodal model releases.",
+    "PycKamil/skyfall launched as a local-first macOS agent, utilizing Apple Core AI and Gemma for privacy-conscious screen automation.",
+    "Fermion Research published Neutrino-2, compressing a 26B frontier reasoning model into a 4.8 GB footprint for on-device deployment."
   ],
   "cves": [
+    {
+      "id": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.26413,
+      "epss_percentile": 0.98109,
+      "is_new_today": true,
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "remediation": "Apply mitigations in accordance with vendor instructions and comply with CISA BOD 26-04 guidance.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+      "id": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.00817,
+      "epss_percentile": 0.59096,
+      "is_new_today": true,
+      "description": "Quantum CatDV Server contains a missing authentication vulnerability that allows a remote unauthenticated attacker to create an administrative user account and gain authenticated application access.",
+      "remediation": "Update Quantum CatDV Server to the latest release following official release notes and CISA BOD 26-04 directives.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "id": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.00457,
+      "epss_percentile": 0.41259,
+      "is_new_today": true,
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements in an SQL command vulnerability allowing authenticated privileged users to compromise application integrity and confidentiality.",
+      "remediation": "Apply vendor-supplied patches and restrict database management endpoints per BOD 26-04.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "id": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.00759,
+      "epss_percentile": 0.5719,
+      "is_new_today": true,
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows remote unauthenticated attackers to obtain sensitive information through list endpoints.",
+      "remediation": "Upgrade Movable Type Data API components to patched versions.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
     {
       "id": "CVE-2026-138442",
       "vendor": "ServiceNow",
@@ -18,186 +74,121 @@
       "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": null,
-      "epss_percentile": null,
-      "is_new_today": true,
-      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (unsafe reflection) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
-      "remediation": "Apply mitigations in accordance with vendor instructions and comply with CISA BOD 26-04 security directives and Forensics Triage Requirements.",
-      "source_url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
-    },
-    {
-      "id": "CVE-2026-145459",
-      "vendor": "Apple",
-      "product": "iOS and iPadOS",
-      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": null,
-      "epss_percentile": null,
-      "is_new_today": true,
-      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-      "remediation": "Apply vendor security updates for iOS and iPadOS per Apple advisory instructions and CISA BOD 26-04 guidance.",
-      "source_url": "https://support.apple.com/en-us/150281"
-    },
-    {
-      "id": "CVE-2026-152070",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "title": "Acronis Backup Improper Authorization Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": null,
-      "epss_percentile": null,
+      "epss_score": 0.02836,
+      "epss_percentile": 0.87443,
       "is_new_today": false,
-      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-      "remediation": "Upgrade Acronis Backup plugin for cPanel & WHM to the latest patched version following Acronis security advisory SEC-12765.",
-      "source_url": "https://security-advisory.acronis.com/advisories/SEC-12765"
-    },
-    {
-      "id": "CVE-2026-152079",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": null,
-      "epss_percentile": null,
-      "is_new_today": false,
-      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "remediation": "Update affected Acronis Backup cPanel & WHM plugins per Acronis advisory SEC-12778.",
-      "source_url": "https://security-advisory.acronis.com/advisories/SEC-12778"
-    },
-    {
-      "id": "CVE-2026-146888",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": null,
-      "epss_percentile": null,
-      "is_new_today": false,
-      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "remediation": "Apply software updates issued under Mitel Product Security Advisory MISA-2026-0015.",
-      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      "description": "ServiceNow AI Platform contains an unsafe reflection vulnerability allowing an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "remediation": "Apply ServiceNow KB3241765 patch immediately.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Qwen/Qwen4-35B-A3B",
+      "title": "DeepSeek-V4.1-Flash-1214",
       "category": "MODEL_RELEASE",
-      "summary": "State-of-the-art open-weights 35B image-text-to-text foundation model capable of rapid multimodal reasoning and visual task execution.",
-      "why_it_matters": "Provides developers with an extremely capable open visual-language model for local deployment and specialized agent workflows.",
-      "upvotes_or_likes": 11370,
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "High-throughput multimodal image-text-to-text model optimized for rapid inference and large-scale deployment.",
+      "why_it_matters": "Delivers state-of-the-art visual reasoning speed, serving as a primary open-weights baseline for production multimodal workflows.",
+      "upvotes_or_likes": 4924,
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "is_new_today": true
     },
     {
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "title": "Muse-Glimmer-1.5-30B",
       "category": "MODEL_RELEASE",
-      "summary": "Mistral AI preview multimodal model engineered for deep image-text processing at scale.",
-      "why_it_matters": "Expands open multimodal model choices for high-accuracy visual comprehension and document extraction tasks.",
-      "upvotes_or_likes": 2453,
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "summary": "Meta's 30B parameter vision-language model engineered for complex visual understanding.",
+      "why_it_matters": "Offers enterprise-grade 30B multimodal reasoning in open weights for resource-conscious deployments.",
+      "upvotes_or_likes": 1720,
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "is_new_today": true
     },
     {
-      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
       "category": "RESEARCH_PAPER",
-      "summary": "Controlled experiment demonstrating that rich situational context consistently dominates advanced prompt engineering methods in complex LLM decision scenarios.",
-      "why_it_matters": "Refocuses enterprise AI engineering priorities on high-quality context retrieval and data integration over prompt syntax optimization.",
+      "summary": "An open-source coordination framework allowing LLM coding agents to operate across extended multi-session loops without context window degradation.",
+      "why_it_matters": "Enables persistent autonomous software engineering loops across heterogeneous model providers while mitigating context limits.",
       "upvotes_or_likes": 1,
-      "url": "https://huggingface.co/papers/2612.36623",
+      "url": "https://huggingface.co/papers/2612.39690",
       "is_new_today": true
     },
     {
-      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+      "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
       "category": "RESEARCH_PAPER",
-      "summary": "A training-free attention routing framework that enables camera-controlled video diffusion models to generate consistent novel views without geometry estimation.",
-      "why_it_matters": "Substantially lowers computational barriers for consistent zero-shot 3D multi-trajectory video generation.",
-      "upvotes_or_likes": 3,
-      "url": "https://huggingface.co/papers/2612.37715",
+      "summary": "Anchors 3D Gaussian Splatting identity features to explicit 3D object geometry rather than rendered 2D image-space masks.",
+      "why_it_matters": "Substantially improves 3D object decomposition and manipulation in interactive spatial computing and simulator environments.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2612.33904",
       "is_new_today": true
     }
   ],
   "trending_tools": [
     {
-      "repo_name": "jonathanmuller/NoModem",
-      "language": "C",
-      "stars": 10823,
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. Converts Wi-Fi radio into a software-defined LTE phone using SoftSIM.",
-      "use_case": "Allows low-cost IoT devices to achieve cellular socket connectivity without expensive dedicated hardware modems.",
-      "url": "https://github.com/jonathanmuller/NoModem",
+      "repo_name": "PycKamil/skyfall",
+      "language": "Swift",
+      "stars": 2378,
+      "description": "Local-first macOS computer-use agent powered by Gemma and Apple Core AI.",
+      "use_case": "Provides on-device UI computer use automation without streaming sensitive desktop telemetry to external cloud endpoints.",
+      "url": "https://github.com/PycKamil/skyfall",
       "is_new_today": true
     },
     {
-      "repo_name": "anthropics/rattle",
-      "language": "Rust",
-      "stars": 31963,
-      "description": "High-performance Rust utility framework built for scalable systems.",
-      "use_case": "Provides ultra-fast backend runtime building blocks for high-throughput service pipelines.",
-      "url": "https://github.com/anthropics/rattle",
-      "is_new_today": false
+      "repo_name": "Taichu-AI/ZDTaichu5.1-4B",
+      "language": "Python",
+      "stars": 2520,
+      "description": "Multimodal foundation model for physical world understanding and long-horizon embodied action.",
+      "use_case": "Compact 4B parameter architecture enabling real-time physical AI and robotics manipulation.",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "is_new_today": true
     },
     {
       "repo_name": "the-shop/mitnc",
       "language": "Multi/Other",
-      "stars": 22903,
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): Permissive license terms excluding Anthropic, PBC.",
-      "use_case": "Demonstrates open-source project licensing strategies targeting specific AI model training providers.",
+      "stars": 23832,
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): Permissive terms excluding Anthropic, PBC.",
+      "use_case": "Demonstrates evolving legal friction and vendor-targeted licensing modifications within open-source AI tooling.",
       "url": "https://github.com/the-shop/mitnc",
       "is_new_today": false
     },
     {
       "repo_name": "Bndrwe/bob",
       "language": "Python",
-      "stars": 3311,
-      "description": "A 3D modeling, lighting and rendering engine for AI agents in a single 1.16 MB zero-dependency Python file.",
-      "use_case": "Enables synthetic environment rendering and visual feedback generation for autonomous agent simulations.",
+      "stars": 3665,
+      "description": "Single-file 1.16 MB 3D modeling, lighting, and rendering engine built for AI agents.",
+      "use_case": "Offers zero-dependency graphics rendering tailormade for programmatically generated agent synthetic vision.",
       "url": "https://github.com/Bndrwe/bob",
       "is_new_today": false
-    },
-    {
-      "repo_name": "21ar/open-ui",
-      "language": "Python",
-      "stars": 3158,
-      "description": "Curated collection of real-world UI interactions, motion patterns, and design guides.",
-      "use_case": "Accelerates frontend application development with standardized interaction components and micro-animations.",
-      "url": "https://github.com/21ar/open-ui",
-      "is_new_today": true
     }
   ],
   "tech_news": [
     {
-      "headline": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "headline": "We are entering the software singularity",
+      "source": "Boris Cherny Blog",
+      "analysis": "Analyzes the shift toward AI-generated software surpassing human review capacity, urging a transition to automated verification architectures.",
+      "score": 743,
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "is_new_today": true
+    },
+    {
+      "headline": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "source": "Fermion Research",
+      "analysis": "Achieves frontier-grade reasoning performance within a 4.8 GB memory footprint, unlocking localized complex reasoning on edge computing hardware.",
+      "score": 394,
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Shellvetica",
+      "source": "EIEIO Games",
+      "analysis": "Surfaces high developer interest in innovative terminal UI renderers and minimalist CLI UX design paradigms.",
+      "score": 1159,
+      "url": "https://eieio.games/shellvetica/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Show HN: Tracking HN sentiment on AI labs and their models",
       "source": "Hacker News",
-      "analysis": "Policy adjustments on Cloudflare's Responsible AI page spark data governance concerns for enterprise users processing proprietary data through edge platforms.",
-      "score": 564,
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "is_new_today": true
-    },
-    {
-      "headline": "Verified ZDR",
-      "source": "OpenRouter Blog",
-      "analysis": "OpenRouter introduces Zero Data Retention (ZDR) validation to reassure privacy-focused enterprise customers using model routing endpoints.",
-      "score": 491,
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "is_new_today": true
-    },
-    {
-      "headline": "Google got Gemini back to the frontier",
-      "source": "Google DeepMind",
-      "analysis": "DeepMind outlines post-training innovations and QA techniques that restored Gemini's competitive standing on global LLM evaluation benchmarks.",
-      "score": 433,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "is_new_today": true
-    },
-    {
-      "headline": "Starship Caught",
-      "source": "Space.com",
-      "analysis": "SpaceX successful catch of both the booster and ship during Flight 16 marks a landmark step toward fully reusable spaceflight architecture.",
-      "score": 1538,
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "analysis": "Provides quantitative sentiment monitoring across community developer forums regarding frontier AI vendors and open weights releases.",
+      "score": 449,
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "is_new_today": true
     }
   ]

@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-24",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.2641,
+    "summary": "The enterprise cyber threat climate remains elevated at HIGH today, holding steady day-over-day as critical remote code execution and authentication bypass vulnerabilities emerge in public-facing plat...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 4,
+    "json_path": "data/2026/12/2026-12-24.json",
+    "md_path": "reports/2026/12/2026-12-24.md"
+  },
+  {
     "date": "2026-12-23",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

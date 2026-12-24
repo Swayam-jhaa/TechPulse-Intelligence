@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-23 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-24 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- NEW: ServiceNow AI Platform (CVE-2026-138442) exposed to unauthenticated remote code execution via unsafe reflection input.
-- NEW: Apple iOS/iPadOS MobileBackup component suffers from a SQL injection flaw (CVE-2026-145459) enabling arbitrary code execution during backup processing.
-- NEW: Qwen4-35B-A3B released as a top-trending open-weights multimodal vision-language model with over 475k initial downloads.
+- CVE-2026-125615 in Six Apart Movable Type presents a high risk of immediate exploitation with an EPSS score of 26.4% (98th percentile) for unauthenticated RCE.
+- Quantum CatDV Server released urgent fixes for CVE-2026-156441, an unauthenticated admin account creation vulnerability.
+- DeepSeek-V4.1-Flash-1214 and Meta's Muse-Glimmer-1.5-30B highlight accelerated open-weight multimodal model releases.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-23)](reports/2026/12/2026-12-23.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-24)](reports/2026/12/2026-12-24.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
