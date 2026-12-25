@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-25",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.7463,
+    "summary": "The cyber threat climate remains at a HIGH posture day-over-day, anchored by intense exploitation risk surrounding critical enterprise platform vulnerabilities. Most notably, Six Apart Movable Type fa...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-25.json",
+    "md_path": "reports/2026/12/2026-12-25.md"
+  },
+  {
     "date": "2026-12-24",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
