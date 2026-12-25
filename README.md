@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-24 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-25 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- CVE-2026-125615 in Six Apart Movable Type presents a high risk of immediate exploitation with an EPSS score of 26.4% (98th percentile) for unauthenticated RCE.
-- Quantum CatDV Server released urgent fixes for CVE-2026-156441, an unauthenticated admin account creation vulnerability.
-- DeepSeek-V4.1-Flash-1214 and Meta's Muse-Glimmer-1.5-30B highlight accelerated open-weight multimodal model releases.
+- CVE-2026-125615 presents an extreme exploitation threat with a 74.63% EPSS score, enabling unauthenticated remote command execution on Movable Type installations.
+- Open-source AI stakeholders are actively organizing coalition lobbying efforts in Washington to protect open weights against regulatory capture.
+- DeepSeek, Meta, and Mistral published major vision-language model updates today, led by DeepSeek-V4.1-Flash-1214 accumulating over 195,000 downloads.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-24)](reports/2026/12/2026-12-24.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-25)](reports/2026/12/2026-12-25.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
