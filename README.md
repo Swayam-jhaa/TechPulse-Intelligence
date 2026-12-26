@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-25 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-26 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- CVE-2026-125615 presents an extreme exploitation threat with a 74.63% EPSS score, enabling unauthenticated remote command execution on Movable Type installations.
-- Open-source AI stakeholders are actively organizing coalition lobbying efforts in Washington to protect open weights against regulatory capture.
-- DeepSeek, Meta, and Mistral published major vision-language model updates today, led by DeepSeek-V4.1-Flash-1214 accumulating over 195,000 downloads.
+- High Exploit Risk: CVE-2026-125615 in Movable Type exhibits an 82.46% EPSS probability score, demanding immediate patching of mt-wizard.cgi to prevent unauthenticated OS command injection.
+- Major Open Weights Drop: DeepSeek-V4.1-Flash-1214 and Mistral's NemoChonk-Nano-95B preview models surfaced today, showing massive community adoption and visual-language model capability growth.
+- Decentralized Milestone: Freenet 1.0 has officially launched, presenting major technical updates for censorship-resistant, decentralized data routing.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-25)](reports/2026/12/2026-12-25.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-26)](reports/2026/12/2026-12-26.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---

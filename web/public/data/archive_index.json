@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-26",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.8246,
+    "summary": "The global threat climate remains at HIGH today, holding steady day-over-day due to extreme exploit probability scores for unauthenticated remote code execution vulnerabilities in enterprise web platf...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-26.json",
+    "md_path": "reports/2026/12/2026-12-26.md"
+  },
+  {
     "date": "2026-12-25",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
