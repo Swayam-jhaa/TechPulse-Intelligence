@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-27",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": null,
+    "summary": "The global cybersecurity threat climate remains at HIGH day-over-day, driven by critical remote access and code execution flaws across enterprise infrastructure. Key vulnerabilities highlighted today ...",
+    "cves_count": 5,
+    "ai_count": 5,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-27.json",
+    "md_path": "reports/2026/12/2026-12-27.md"
+  },
+  {
     "date": "2026-12-26",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
