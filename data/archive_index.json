@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-28",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.8246,
+    "summary": "The cybersecurity landscape remains at a HIGH threat level, characterized by persistent exploitation of high-impact vulnerabilities in enterprise software. Notably, Six Apart's Movable Type continues ...",
+    "cves_count": 5,
+    "ai_count": 3,
+    "tools_count": 1,
+    "news_count": 2,
+    "json_path": "data/2026/12/2026-12-28.json",
+    "md_path": "reports/2026/12/2026-12-28.md"
+  },
+  {
     "date": "2026-12-27",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

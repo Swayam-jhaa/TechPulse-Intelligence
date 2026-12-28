@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-28",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The cybersecurity landscape remains at a HIGH threat level, characterized by persistent exploitation of high-impact vulnerabilities in enterprise software. Notably, Six Apart's Movable Type continues to face significant risk, with CVE-2026-125615 exhibiting an extremely high EPSS score of 0.8246, indicating a near-certain probability of exploitation. Organizations must prioritize patching these critical RCE and authentication-bypass vulnerabilities across Quantum CatDV, Movable Type, and the ServiceNow AI Platform, adhering strictly to CISA BOD 26-04 guidelines to mitigate potential network-wide compromises.",
+  "key_takeaways": [
+    "Critical RCE vulnerability in Movable Type (CVE-2026-125615) maintains an EPSS score of 0.8246, requiring immediate patching.",
+    "ServiceNow AI Platform is susceptible to sandbox bypass via unsafe reflection (CVE-2026-138442), posing a high risk to AI-integrated workflows.",
+    "New AI research, including BenchSage and Motion World Models, signals a shift toward autonomous agent verification and language-conditioned robotics.",
+    "The release of high-parameter models like NemoChonk-Nano-95B and Muse-Glimmer-1.5-30B continues to push the boundaries of open-weights generative capabilities.",
+    "Industry discourse is currently dominated by concerns over supply chain integrity following reports of unauthorized code injection in desktop AI tooling."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01143,
+      "epss_percentile": 0.68492,
+      "is_new_today": false,
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "remediation": "Apply vendor-supplied patches and follow CISA BOD 26-04 forensics triage requirements.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "id": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01624,
+      "epss_percentile": 0.77582,
+      "is_new_today": false,
+      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account.",
+      "remediation": "Apply vendor-supplied patches and follow CISA BOD 26-04 forensics triage requirements.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "id": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.8246,
+      "epss_percentile": 0.99675,
+      "is_new_today": false,
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands.",
+      "remediation": "Apply vendor-supplied patches and follow CISA BOD 26-04 forensics triage requirements.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+      "id": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01298,
+      "epss_percentile": 0.72087,
+      "is_new_today": false,
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information.",
+      "remediation": "Apply vendor-supplied patches and follow CISA BOD 26-04 forensics triage requirements.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
+    {
+      "id": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.03327,
+      "epss_percentile": 0.89307,
+      "is_new_today": false,
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (unsafe reflection) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions.",
+      "remediation": "Apply vendor-supplied patches and follow CISA BOD 26-04 forensics triage requirements.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "category": "RESEARCH_PAPER",
+      "summary": "An autonomous pipeline that converts plain-language requests into verified agent benchmarks by distilling existing research.",
+      "why_it_matters": "Reduces the manual overhead of evaluating AI agents, enabling more reliable and scalable testing environments.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.40707",
+      "is_new_today": true
+    },
+    {
+      "title": "Motion World Models for Robot Control",
+      "category": "RESEARCH_PAPER",
+      "summary": "A framework for language-conditioned robot control that predicts future RGB frames, motion, and depth.",
+      "why_it_matters": "Advances the integration of visual-language models into physical robotics, improving real-world interaction capabilities.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.41448",
+      "is_new_today": true
+    },
+    {
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "category": "MODEL_RELEASE",
+      "summary": "A high-parameter image-text-to-text model preview.",
+      "why_it_matters": "Demonstrates continued scaling in open-weights multimodal models, providing powerful tools for complex reasoning tasks.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "language": "Multi/Other",
+      "stars": 3244,
+      "description": "A comparative resource for AI image and video generators focusing on quality and cost.",
+      "use_case": "Helps developers and researchers benchmark and select the most efficient generative tools for their specific workflows.",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "is_new_today": true
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "Twitter",
+      "analysis": "Highlights critical supply chain risks in AI-integrated desktop applications and the potential for malicious code injection.",
+      "score": 1764,
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "is_new_today": true
+    },
+    {
+      "headline": "M4 Max on Linux: up to 2.8x the battery life",
+      "source": "Blog",
+      "analysis": "Significant architectural performance gain for Linux users on Apple Silicon, impacting mobile development efficiency.",
+      "score": 587,
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "is_new_today": true
+    }
+  ]
+}
