@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-28 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-29 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
+> **Threat Assessment**: HIGH | **Active CVEs**: 3 | **AI Breakthroughs**: 2
 
 ### Highlights
-- Critical RCE vulnerability in Movable Type (CVE-2026-125615) maintains an EPSS score of 0.8246, requiring immediate patching.
-- ServiceNow AI Platform is susceptible to sandbox bypass via unsafe reflection (CVE-2026-138442), posing a high risk to AI-integrated workflows.
-- New AI research, including BenchSage and Motion World Models, signals a shift toward autonomous agent verification and language-conditioned robotics.
+- Critical authentication bypass and code injection vulnerabilities identified in SonicWall, Movable Type, and Rocket Terminal Emulator.
+- Major security compromise reported in the official Ansible Galaxy registry, requiring immediate audit of automated deployment pipelines.
+- AI research is shifting toward agent-native training control planes (WeTrain) and efficient long-context speculative decoding (LEND).
 
-👉 **[Read Full Daily Intelligence Report (2026-12-28)](reports/2026/12/2026-12-28.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-29)](reports/2026/12/2026-12-29.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
