@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-29 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-30 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 3 | **AI Breakthroughs**: 2
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 2
 
 ### Highlights
-- Critical authentication bypass and code injection vulnerabilities identified in SonicWall, Movable Type, and Rocket Terminal Emulator.
-- Major security compromise reported in the official Ansible Galaxy registry, requiring immediate audit of automated deployment pipelines.
-- AI research is shifting toward agent-native training control planes (WeTrain) and efficient long-context speculative decoding (LEND).
+- Critical RCE vulnerabilities identified in Nu.Validator and GLPI, requiring immediate patching to prevent unauthorized command execution.
+- A 26-year-old glibc vulnerability has surfaced, potentially allowing local privilege escalation to root without authentication.
+- AI research is shifting toward efficiency, with new papers focusing on KV cache reuse and constant-time view synthesis for multi-agent systems.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-29)](reports/2026/12/2026-12-29.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-30)](reports/2026/12/2026-12-30.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
