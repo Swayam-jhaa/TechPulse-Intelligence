@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-30 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-31 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 2
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
 
 ### Highlights
-- Critical RCE vulnerabilities identified in Nu.Validator and GLPI, requiring immediate patching to prevent unauthorized command execution.
-- A 26-year-old glibc vulnerability has surfaced, potentially allowing local privilege escalation to root without authentication.
-- AI research is shifting toward efficiency, with new papers focusing on KV cache reuse and constant-time view synthesis for multi-agent systems.
+- Immediate remediation required for Trellix HX Console; prioritize patching the chainable authentication and SSRF vulnerabilities (CVE-2026-107105, CVE-2026-13403, CVE-2026-107101).
+- Broadcom VMware vCenter OS command injection (CVE-2026-149566) poses a high risk; restrict administrative access and apply vendor patches immediately.
+- AI research is shifting toward 'coarser' generative priors to optimize sampling steps, moving away from strict pixel-level reconstruction.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-30)](reports/2026/12/2026-12-30.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-31)](reports/2026/12/2026-12-31.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
