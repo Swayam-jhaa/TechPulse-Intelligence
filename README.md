@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-31 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2027-01-01 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Immediate remediation required for Trellix HX Console; prioritize patching the chainable authentication and SSRF vulnerabilities (CVE-2026-107105, CVE-2026-13403, CVE-2026-107101).
-- Broadcom VMware vCenter OS command injection (CVE-2026-149566) poses a high risk; restrict administrative access and apply vendor patches immediately.
-- AI research is shifting toward 'coarser' generative priors to optimize sampling steps, moving away from strict pixel-level reconstruction.
+- NEW: HaloPSA emergency security advisory (CVE-2026-160777) identifies an unauthenticated database takeover vulnerability via /api/Tickets.
+- NEW: River-1-Base releases a massive 2.66-trillion parameter open-weight model, pushing open-source AI performance boundaries.
+- NEW: Privacy defect in Codex Desktop leaks raw Git diffs to telemetry servers regardless of user privacy settings.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-31)](reports/2026/12/2026-12-31.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2027-01-01)](reports/2027/01/2027-01-01.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---

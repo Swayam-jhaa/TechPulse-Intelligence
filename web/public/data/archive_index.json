@@ -1,5 +1,18 @@
 [
   {
+    "date": "2027-01-01",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.0221,
+    "summary": "The global cybersecurity threat climate remains at HIGH today, holding steady day-over-day following the discovery of a high-severity authentication bypass in Halo Service Solutions HaloPSA (CVE-2026-...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2027/01/2027-01-01.json",
+    "md_path": "reports/2027/01/2027-01-01.md"
+  },
+  {
     "date": "2026-12-31",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
