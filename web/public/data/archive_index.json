@@ -1,5 +1,18 @@
 [
   {
+    "date": "2027-01-02",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.0855,
+    "summary": "The global threat landscape remains HIGH day-over-day, characterized by critical authentication bypasses and command execution risks across enterprise security and service platforms. HaloPSA vulnerabi...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2027/01/2027-01-02.json",
+    "md_path": "reports/2027/01/2027-01-02.md"
+  },
+  {
     "date": "2027-01-01",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

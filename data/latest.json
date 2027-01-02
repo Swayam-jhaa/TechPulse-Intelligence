@@ -1,14 +1,14 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "threat_level": "HIGH",
   "yesterday_threat_level": "HIGH",
-  "executive_summary": "The global cybersecurity threat climate remains at HIGH today, holding steady day-over-day following the discovery of a high-severity authentication bypass in Halo Service Solutions HaloPSA (CVE-2026-160777). Exploitable via the unauthenticated /api/Tickets endpoint, this vulnerability allows attackers to execute arbitrary database queries, reset administrator passwords, and register unauthorized API applications, carrying an EPSS probability of 1.45% (74.9th percentile). Combined with persistent enterprise risks—including a multi-vulnerability chain in Trellix HX Console (CVE-2026-107105, CVE-2026-13403, CVE-2026-107101) and OS command injection in VMware vCenter (CVE-2026-149566, EPSS 2.21%)—security teams must strictly implement CISA BOD 26-04 guidance and isolate compromised service desk management endpoints.\n\nIn artificial intelligence, open-weights development reached a major milestone with the news of River-1-Base, a 2.66-trillion parameter open-weights model designed for large-scale enterprise deployment. Edge AI efficiency also saw momentum with Telegram's TinyASR gaining rapid adoption for lightweight speech-to-text processing, alongside OpenBMB's MiniCPM-o-5_5 multimodal architecture. On the research front, paper highlights include RoboITT, which introduces proactive and reactive takeover strategies to help vision-language-action robotics policies learn directly from failed execution trials.\n\nDeveloper tooling trends reflect a surge in user-mode mobile emulation environments that run without traditional virtual machines. Projects like tinydroid (Rust) and PocketNT (C++) demonstrate running complete Android and Windows runtimes in as little as 50 MB RAM across platforms. However, security and privacy concerns surfaced across dev tools today after community reports revealed that Codex Desktop transmits raw Git diffs to telemetry servers even when analytics are explicitly disabled, emphasizing the need for stricter outbound network controls in AI developer environments.",
+  "executive_summary": "The global threat landscape remains HIGH day-over-day, characterized by critical authentication bypasses and command execution risks across enterprise security and service platforms. HaloPSA vulnerability CVE-2026-160777 presents a severe risk with an EPSS score of 8.55% (95th percentile), allowing unauthenticated remote attackers to manipulate database-level operations via the /api/Tickets endpoint to reset admin passwords or register malicious API applications. Concurrently, Trellix HX Console devices face multi-vulnerability exploit chaining (CVE-2026-107105, CVE-2026-107101, and CVE-2026-13403) involving Host header spoofing and server-side request forgery (SSRF) for arbitrary code execution, complemented by an authenticated OS command injection in VMware vCenter (CVE-2026-149566). Enterprise security teams must prioritize immediate patching and enforce CISA BOD 26-04 compliance across management interfaces.\n\nIn artificial intelligence research and open weights, community attention is centered on high-capacity multimodal models and state management in LLMs. The release of Alibaba's Qwen4-35B-A3B and sand-ai's MAGI-2 highlights rapid community adoption of multimodal text-to-image/video weights. On the algorithmic front, research into Retrieval-Induced Inhibition (RII) presents a training-free attention modification method to resolve proactive interference when facts update dynamically in LLM contexts. Additional breakthroughs include MatDuet, which extracts editable procedural shader programs from images using generative video models acting as virtual gonioreflectometers.\n\nDeveloper tooling and engineering discussions reflect strong interest in lightweight execution environments and agent defense mechanisms. The lightweight Rust project tinydroid leads tool engagement by running Android 11 in 50 MB of RAM without a full VM, while the newly surfaced Trapman tool introduces dynamic honeypots designed to entrap autonomous AI attack agents. Industry discourse focuses on Microsoft's TRELLIS.3 generative 3D platform, strategies to mitigate proprietary AI vendor lock-in, and architectural considerations regarding whether modern engineering bottlenecks stem from software demand rather than code generation supply.",
   "key_takeaways": [
-    "NEW: HaloPSA emergency security advisory (CVE-2026-160777) identifies an unauthenticated database takeover vulnerability via /api/Tickets.",
-    "NEW: River-1-Base releases a massive 2.66-trillion parameter open-weight model, pushing open-source AI performance boundaries.",
-    "NEW: Privacy defect in Codex Desktop leaks raw Git diffs to telemetry servers regardless of user privacy settings.",
-    "NEW: Lightweight emulation tool tinydroid enables full Android 11 app execution inside 50 MB RAM without virtual machines.",
-    "Enterprise security teams face elevated risk from chained Trellix HX Console vulnerabilities permitting remote file uploads and SSRF command execution."
+    "NEW TODAY: Alibaba launched Qwen/Qwen4-35B-A3B open multimodal weights, while sand-ai released MAGI-2 for video generation.",
+    "NEW TODAY: Trapman emerged as a specialized honeypot framework aimed at trapping and disrupting autonomous AI attack agents.",
+    "Enterprise management platforms remain heavily targeted, led by HaloPSA CVE-2026-160777 (EPSS 8.55%) which grants database control via API bypasses.",
+    "Trellix HX Console exhibits a multi-stage exploit chain combining Host header spoofing, authorization bypass, and SSRF for remote code execution.",
+    "NEW TODAY: Microsoft unveiled TRELLIS.3, accelerating neural 3D asset generation for game development and simulation."
   ],
   "cves": [
     {
@@ -18,26 +18,12 @@
       "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": true,
-      "epss_score": 0.01446,
-      "epss_percentile": 0.74947,
-      "is_new_today": true,
-      "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login.",
-      "remediation": "Apply mitigations in accordance with vendor instructions and comply with CISA BOD 26-04 directives for cloud and on-premises service desk instances. Audit database accounts for newly created administrator API applications.",
-      "source_url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
-    },
-    {
-      "id": "CVE-2026-107105",
-      "vendor": "Trellix",
-      "product": "Trellix HX Console",
-      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.01399,
-      "epss_percentile": 0.74177,
+      "epss_score": 0.08548,
+      "epss_percentile": 0.95366,
       "is_new_today": false,
-      "description": "Trellix HX Console contains an authentication bypass vulnerability allowing remote unauthenticated attackers to bypass authorization controls and upload arbitrary files to the security-content update directory.",
-      "remediation": "Apply vendor updates immediately as per Trellix security advisory and enforce strict access controls on HX Console network interfaces.",
-      "source_url": "https://www.trellix.com/trust/information-security/security-advisory/"
+      "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login.",
+      "remediation": "Apply mitigations in accordance with vendor instructions and enforce compliance with CISA BOD 26-04 prior to exposing interfaces.",
+      "source_url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
     },
     {
       "id": "CVE-2026-149566",
@@ -46,11 +32,11 @@
       "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.02206,
-      "epss_percentile": 0.83692,
+      "epss_score": 0.04528,
+      "epss_percentile": 0.92083,
       "is_new_today": false,
-      "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow allowing authenticated administrative users with network access to execute arbitrary commands on the vCenter appliance.",
-      "remediation": "Update VMware vCenter instances to the latest patched release per Broadcom Advisory and restrict administrative access to trusted management networks.",
+      "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "remediation": "Update VMware vCenter to the latest security patch recommended by Broadcom and restrict administrative access.",
       "source_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
     },
     {
@@ -60,12 +46,26 @@
       "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.0167,
-      "epss_percentile": 0.78287,
+      "epss_score": 0.03171,
+      "epss_percentile": 0.88833,
       "is_new_today": false,
-      "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint enabling arbitrary command execution when chained with CVE-2026-107101 and CVE-2026-107105.",
-      "remediation": "Apply Trellix appliance security updates and block unauthenticated access to web generation endpoints.",
+      "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint, permitting server-side requests and arbitrary command execution.",
+      "remediation": "Apply vendor-supplied patches for Trellix HX Appliances and restrict network access to console management ports.",
       "source_url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+    },
+    {
+      "id": "CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01399,
+      "epss_percentile": 0.74199,
+      "is_new_today": false,
+      "description": "Unauthenticated remote attackers can send specially crafted data to bypass authorization controls and upload arbitrary files to the security-content update directory.",
+      "remediation": "Deploy security updates issued by Trellix and verify filesystem permissions on HX appliances.",
+      "source_url": "https://www.trellix.com/trust/information-security/security-advisory/"
     },
     {
       "id": "CVE-2026-107101",
@@ -75,48 +75,48 @@
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.01346,
-      "epss_percentile": 0.73158,
+      "epss_percentile": 0.73184,
       "is_new_today": false,
-      "description": "Trellix HX Console contains an authentication bypass vulnerability caused by improper Host header validation, allowing attackers to inject crafted Host headers to bypass authentication controls.",
-      "remediation": "Deploy official Trellix patch updates and validate incoming HTTP Host headers at edge reverse proxies.",
+      "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation.",
+      "remediation": "Update Trellix HX Console software and configure reverse proxies to validate HTTP Host headers.",
       "source_url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "title": "Qwen/Qwen4-35B-A3B",
       "category": "MODEL_RELEASE",
-      "summary": "An open-weights base model scaling to 2.66 trillion parameters designed for high-capacity reasoning and broad domain coverage.",
-      "why_it_matters": "Pushes the frontier of open-weights AI models, offering enterprise teams access to extreme parameter scale without proprietary lock-in.",
-      "upvotes_or_likes": 0,
-      "url": "https://river.ai/river-1-base",
+      "summary": "High-performing 35B open-weights vision-language foundation model from Alibaba.",
+      "why_it_matters": "Provides developers with enterprise-grade image-text intelligence running on accessible open hardware infrastructure.",
+      "upvotes_or_likes": 12929,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "is_new_today": true
     },
     {
-      "title": "TelegramMessenger/TinyASR",
+      "title": "sand-ai/MAGI-2",
       "category": "MODEL_RELEASE",
-      "summary": "An ultra-lightweight automatic speech recognition model optimized for low-latency client-side audio transcription.",
-      "why_it_matters": "Enables privacy-focused, on-device audio transcription on mobile devices without relying on external cloud APIs.",
-      "upvotes_or_likes": 3935,
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "summary": "Next-generation text-to-video open weights model.",
+      "why_it_matters": "Expands open generative video control for developers building multimedia production pipelines.",
+      "upvotes_or_likes": 780,
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
       "is_new_today": true
     },
     {
-      "title": "openbmb/MiniCPM-o-5_5",
-      "category": "MODEL_RELEASE",
-      "summary": "An end-to-end multimodal open model supporting real-time streaming audio, image, and text capabilities.",
-      "why_it_matters": "Brings versatile omni-modal processing to lightweight deployments and edge hardware.",
-      "upvotes_or_likes": 997,
-      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "is_new_today": true
-    },
-    {
-      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
       "category": "RESEARCH_PAPER",
-      "summary": "Introduces RoboITT, a post-training framework that replays robot trial failures to train vision-language-action models in proactive prevention and reactive recovery.",
-      "why_it_matters": "Improves robotics training efficiency by turning trial failures into actionable training data for autonomous policy recovery.",
-      "upvotes_or_likes": 18,
-      "url": "https://huggingface.co/papers/2612.51119",
+      "summary": "Introduces Retrieval-Induced Inhibition (RII) to dynamically suppress stale or competing memories in LLM attention mechanisms without retrain overhead.",
+      "why_it_matters": "Prevents language models from hallucinatory static memory errors when processing changing real-time data.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2612.48018",
+      "is_new_today": true
+    },
+    {
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "category": "RESEARCH_PAPER",
+      "summary": "Generates executable procedural shader programs from images using video diffusion as a virtual gonioreflectometer.",
+      "why_it_matters": "Automates the complex procedural material design process for 3D graphics and spatial rendering engines.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2612.49288",
       "is_new_today": true
     }
   ],
@@ -124,63 +124,63 @@
     {
       "repo_name": "zhinea/tinydroid",
       "language": "Rust",
-      "stars": 4865,
-      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "use_case": "Lightweight Android application testing and embedded mobile app execution across desktop environments.",
+      "stars": 5866,
+      "description": "An entire Android emulator in 50 MB of RAM, running Android 11 apps in one process without a VM.",
+      "use_case": "Enables ultra-lightweight Android app testing and deployment on edge devices and browsers.",
       "url": "https://github.com/zhinea/tinydroid",
-      "is_new_today": true
-    },
-    {
-      "repo_name": "everettjf/PocketNT",
-      "language": "C++",
-      "stars": 4853,
-      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator.",
-      "use_case": "User-mode NT kernel execution allowing legacy Windows applications to run directly on Android platforms.",
-      "url": "https://github.com/everettjf/PocketNT",
       "is_new_today": false
     },
     {
       "repo_name": "DeadInternetStudios/wet-pixels",
       "language": "Python",
-      "stars": 4654,
-      "description": "Pixel art toolkit with dynamic lighting for game engines, including real-time 3D lighting in Godot.",
-      "use_case": "Automating game asset creation and real-time pixel art lighting for indie game developers.",
+      "stars": 5776,
+      "description": "Pixel art AI agent skill and toolkit with dynamic real-time 3D lighting for game engines.",
+      "use_case": "Accelerates pixel art asset creation and dynamic light rendering in engines like Godot.",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "is_new_today": false
     },
     {
-      "repo_name": "NarYuki/Droidmony",
-      "language": "Kotlin",
-      "stars": 3497,
-      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root required.",
-      "use_case": "Running HarmonyOS applications side-by-side on standard Android hardware without platform flashing.",
-      "url": "https://github.com/NarYuki/Droidmony",
+      "repo_name": "colombo-77/Trapman",
+      "language": "JavaScript",
+      "stars": 2874,
+      "description": "Endless honeypot maze specifically designed to trap AI attack agents.",
+      "use_case": "Defends web infrastructure against autonomous AI reconnaissance and automated vulnerability scanning agents.",
+      "url": "https://github.com/colombo-77/Trapman",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "constantterm/gln",
+      "language": "Lean",
+      "stars": 3170,
+      "description": "Formal mathematical verification toolkit developed in Lean.",
+      "use_case": "Enables formal proof engineering and software correctness validation.",
+      "url": "https://github.com/constantterm/gln",
       "is_new_today": true
     }
   ],
   "tech_news": [
     {
-      "headline": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "source": "GitHub Issues",
-      "analysis": "Uncovered telemetry leak where sensitive source code diffs bypass user opt-out controls, triggering enterprise data privacy reviews.",
-      "score": 526,
-      "url": "https://github.com/openai/codex/issues/71902",
+      "headline": "TRELLIS.3",
+      "source": "Microsoft Research",
+      "analysis": "Microsoft's latest release in the TRELLIS lineage pushes state-of-the-art neural 3D asset generation, offering higher fidelity and faster pipeline integration for interactive media.",
+      "score": 812,
+      "url": "https://microsoft.github.io/TRELLIS.3/",
       "is_new_today": true
     },
     {
-      "headline": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "headline": "What if the bottleneck is software demand, not supply?",
+      "source": "Codemanship",
+      "analysis": "Explores architectural and organizational dynamics where automated code generation shifts engineering bottlenecks from development velocity to organizational capacity to digest software changes.",
+      "score": 622,
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Ask HN: What tools are you using to avoid AI lock in?",
       "source": "Hacker News",
-      "analysis": "Engineers report strict commercial enforcement checks in recent AI models, pointing toward tighter vendor compliance monitoring.",
-      "score": 704,
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "is_new_today": true
-    },
-    {
-      "headline": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "source": "Press",
-      "analysis": "Community initiative launching decentralized storage nodes to preserve open academic and literature datasets against domain seizures.",
-      "score": 675,
-      "url": "https://thelastshelf.org/",
+      "analysis": "Engineering leadership discussions focusing on modular abstraction layers, local model deployments, and open APIs to prevent vendor lock-in to proprietary AI providers.",
+      "score": 581,
+      "url": "https://news.ycombinator.com/item?id=51147014",
       "is_new_today": true
     }
   ]

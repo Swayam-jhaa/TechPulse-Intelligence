@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2027-01-01 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2027-01-02 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- NEW: HaloPSA emergency security advisory (CVE-2026-160777) identifies an unauthenticated database takeover vulnerability via /api/Tickets.
-- NEW: River-1-Base releases a massive 2.66-trillion parameter open-weight model, pushing open-source AI performance boundaries.
-- NEW: Privacy defect in Codex Desktop leaks raw Git diffs to telemetry servers regardless of user privacy settings.
+- NEW TODAY: Alibaba launched Qwen/Qwen4-35B-A3B open multimodal weights, while sand-ai released MAGI-2 for video generation.
+- NEW TODAY: Trapman emerged as a specialized honeypot framework aimed at trapping and disrupting autonomous AI attack agents.
+- Enterprise management platforms remain heavily targeted, led by HaloPSA CVE-2026-160777 (EPSS 8.55%) which grants database control via API bypasses.
 
-👉 **[Read Full Daily Intelligence Report (2027-01-01)](reports/2027/01/2027-01-01.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2027-01-02)](reports/2027/01/2027-01-02.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
